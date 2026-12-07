@@ -126,7 +126,7 @@
   },
   "watch": [
     {
-      "contains": "3+1",
+      "contains": "3+2",
       "brand": "塔斯汀",
       "max_price": 20.0
     }
