@@ -102,6 +102,24 @@ git push -u origin main
 - **缓存不是长期存储**：7 天不跑就会被清，届时重新建库
 - 别把 `browser_profile/`、`config.json` 里的私密内容提交上去（`.gitignore` 已经排掉前者）
 
+### 在网页上改（不用敲命令）
+
+```powershell
+python serve.py --lan      # 或双击 serve.bat
+```
+
+打开 <http://127.0.0.1:8765/>，右下角有个 **⚙ 阈值** 按钮，点进去就是设置页：
+
+- 品牌线：每个品牌的白菜线 + 重点规格线，直接填数字
+- 全局：`max_price` / `min_price`
+- 指定商品线：每行一条 `关键词|品牌|价格`
+- **保存** → 写进 `config.json`，下一轮扫描生效
+- **保存并同步到 GitHub** → 顺手 commit + push，云端下一轮按新阈值跑
+
+手机连同一个 Wi-Fi 也能开：`http://<本机IP>:8765/settings`。
+
+> GitHub Pages 上那份报告是静态的，只能看不能改；要改阈值走本机这个页面。
+
 ## 判定规则
 
 一条商品命中任意一条就提醒：
