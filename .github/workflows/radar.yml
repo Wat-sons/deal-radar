@@ -7,9 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
   group: deal-radar
@@ -56,29 +54,15 @@ jobs:
         if: always()
         run: tail -30 logs/scan.log || true
 
-      - uses: actions/upload-artifact@v4
-        if: always()
+      - name: Prepare site
+        run: |
+          mkdir -p public
+          cp reports/latest.html public/index.html || echo "<h1>暂无报告</h1>" > public/index.html
+
+      - name: Publish to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          name: report
-          path: reports/latest.html
-
-  deploy:
-    needs: scan
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          name: report
-          path: public
-
-      - uses: actions/configure-pages@v5
-
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: public
-
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
+          publish_branch: gh-pages
+          commit_message: "report update"
