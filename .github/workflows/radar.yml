@@ -1,0 +1,84 @@
+name: deal-radar
+
+on:
+  schedule:
+    # 每小时第 7 分钟跑一次（GitHub 的 cron 有 5~15 分钟延迟，属正常）
+    - cron: "7 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: deal-radar
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 价格历史库（用来算「同款新低」）用缓存跨轮保留；
+      # 缓存可能被 GitHub 回收，丢了也只是重新建库，不影响功能
+      - name: Restore price history
+        uses: actions/cache/restore@v4
+        with:
+          path: data
+          key: radar-db-${{ github.run_id }}
+          restore-keys: |
+            radar-db-
+
+      - name: Scan
+        continue-on-error: true
+        env:
+          TZ: Asia/Shanghai
+          RADAR_WEBHOOK_URL: ${{ secrets.RADAR_WEBHOOK_URL }}
+          RADAR_WEBHOOK_TYPE: ${{ secrets.RADAR_WEBHOOK_TYPE }}
+        run: |
+          python -c "import sys; print(sys.version)"
+          python radar.py scan
+
+      - name: Save price history
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data
+          key: radar-db-${{ github.run_id }}
+
+      - name: Show scan log
+        if: always()
+        run: tail -30 logs/scan.log || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: report
+          path: reports/latest.html
+
+  deploy:
+    needs: scan
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: report
+          path: public
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
