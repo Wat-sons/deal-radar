@@ -124,5 +124,11 @@
     "db": "data/radar.db",
     "reports": "reports"
   },
-  "watch": []
+  "watch": [
+    {
+      "contains": "3+1",
+      "brand": "塔斯汀",
+      "max_price": 20.0
+    }
+  ]
 }
