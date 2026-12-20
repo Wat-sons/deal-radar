@@ -1,6 +1,16 @@
 name: deal-radar
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "prototype/**"
+      - "tools/build_site.py"
+      - "tools/export_site_data.py"
+      - ".github/workflows/radar.yml"
+      - "radar/**"
+      - "config.json"
   schedule:
     # 每小时第 7 分钟跑一次（GitHub 的 cron 有 5~15 分钟延迟，属正常）
     - cron: "7 * * * *"
@@ -16,6 +26,8 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Shanghai
     steps:
       - uses: actions/checkout@v4
 
@@ -33,10 +45,12 @@ jobs:
           restore-keys: |
             radar-db-
 
+      - name: Test site build
+        run: python -m unittest tests.test_site_build -v
+
       - name: Scan
         continue-on-error: true
         env:
-          TZ: Asia/Shanghai
           RADAR_WEBHOOK_URL: ${{ secrets.RADAR_WEBHOOK_URL }}
           RADAR_WEBHOOK_TYPE: ${{ secrets.RADAR_WEBHOOK_TYPE }}
         run: |
@@ -54,10 +68,8 @@ jobs:
         if: always()
         run: tail -30 logs/scan.log || true
 
-      - name: Prepare site
-        run: |
-          mkdir -p public
-          cp reports/latest.html public/index.html || echo "<h1>暂无报告</h1>" > public/index.html
+      - name: Build frontend
+        run: python tools/build_site.py --out public
 
       - name: Publish to gh-pages
         uses: peaceiris/actions-gh-pages@v4
@@ -65,4 +77,4 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public
           publish_branch: gh-pages
-          commit_message: "report update"
+          commit_message: "site update: deal radar frontend"

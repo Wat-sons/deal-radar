@@ -17,6 +17,7 @@ import sys
 from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
@@ -27,6 +28,7 @@ from radar.models import match_focus  # noqa: E402
 
 SCHEMA_VERSION = 1
 TIMEZONE = "Asia/Shanghai"
+SHANGHAI_TZ = ZoneInfo(TIMEZONE)
 PRICE_TYPE = "reported_price"
 SOURCE_NAMES = {"smzdm": "什么值得买"}
 
@@ -152,6 +154,12 @@ def _serialize_alert(row: sqlite3.Row, cfg: dict, focus_map: dict[str, list[str]
 
 
 def build_export(db_path: Path, cfg: dict, generated_at: datetime) -> dict:
+    # 不依赖 Host 时区：naive 时间按上海时间解释，aware 时间先换算到上海时间。
+    local_at = (
+        generated_at.replace(tzinfo=SHANGHAI_TZ)
+        if generated_at.tzinfo is None
+        else generated_at.astimezone(SHANGHAI_TZ)
+    )
     conn = sqlite3.connect(f"file:{db_path.as_posix()}?mode=ro", uri=True)
     conn.row_factory = sqlite3.Row
     try:
@@ -183,7 +191,7 @@ def build_export(db_path: Path, cfg: dict, generated_at: datetime) -> dict:
             if d["inReportScope"]:
                 platforms_scope[name] = platforms_scope.get(name, 0) + 1
 
-        cutoff = (generated_at - timedelta(hours=24)).isoformat(timespec="seconds")
+        cutoff = (local_at.replace(tzinfo=None) - timedelta(hours=24)).isoformat(timespec="seconds")
         alert_rows = conn.execute(
             """
             SELECT a.id AS alert_id, a.source, a.source_id, a.price AS alert_price,
@@ -237,7 +245,7 @@ def build_export(db_path: Path, cfg: dict, generated_at: datetime) -> dict:
     return {
         "schemaVersion": SCHEMA_VERSION,
         "meta": {
-            "generatedAt": generated_at.isoformat(timespec="seconds"),
+            "generatedAt": local_at.isoformat(timespec="seconds"),
             "lastScanAt": (last_scan["v"] if last_scan else None),
             "timeZone": TIMEZONE,
             "currency": "CNY",
@@ -293,7 +301,7 @@ def main() -> int:
 
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
-    generated_at = datetime.fromisoformat(args.now) if args.now else datetime.now()
+    generated_at = datetime.fromisoformat(args.now) if args.now else datetime.now().astimezone()
     cfg = cfgmod.load(args.config)
     payload = build_export(Path(args.db), cfg, generated_at)
 
