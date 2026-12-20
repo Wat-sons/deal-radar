@@ -8,6 +8,8 @@
 > 真实数据快照：`prototype/data/site-data.json`
 > 工程审计：`DEAL_RADAR_AUDIT.md`
 
+> **状态更新（2026-12-20）：** 本规范对应的前端已接入 GitHub Pages 自动发布；线上地址 <https://wat-sons.github.io/deal-radar/>，上线后复核见 `prototype/QA_REPORT.md` §8。
+
 ---
 
 ## 1. 这次不做“黄色版 Dashboard”

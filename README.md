@@ -1,17 +1,19 @@
 # 团购雷达
 
-**在线看报告：<https://wat-sons.github.io/deal-radar/>**（每小时自动更新）
+**在线看新版：<https://wat-sons.github.io/deal-radar/>**（卡通前端，Actions 定时扫描后自动发布）
 
-> **2026-12-20 视觉重构进行中（Phase 01 + 02）**
+> **2026-12-20：Phase 01–03 已完成，新版前端已上线。**
 > 工程与数据审计见 [DEAL_RADAR_AUDIT.md](DEAL_RADAR_AUDIT.md)；
 > 卡通视觉规范见 [DEAL_RADAR_ART_DIRECTION.md](DEAL_RADAR_ART_DIRECTION.md)；
-> 可运行原型见 [prototype/README.md](prototype/README.md)。原型尚未接入线上，采集与判定逻辑未改。
+> 新版前端源码与本地预览见 [prototype/README.md](prototype/README.md)；
+> 上线后的浏览器复核结果见 [prototype/QA_REPORT.md](prototype/QA_REPORT.md)。采集与判定逻辑未改。
 
 盯麦当劳 / 肯德基 / 塔斯汀的美团团购套餐，**50 元以内、价格跌破你自己定的「白菜线」就弹通知**。
 
 - 数据：什么值得买（SMZDM）本地生活频道，聚合了美团、抖音、淘宝的团购爆料；标题是商品名，`price` 取自 `article_price`（爆料标价，不等同于经核验的最终实付价）
 - 判定：白菜线 / 同款其他爆料最低 / 原价 5 折以下（可选：同品类分位）——当前实现与“历史新低”的语义差异见审计报告
 - 通知：Windows 桌面 toast、企业微信 / 钉钉 / 飞书 / Server酱 / Telegram、邮件
+- 新版前端：源文件在 `prototype/`，由 `tools/build_site.py` 从 SQLite 重新导出快照后构建；Actions 在定时任务、手动触发或前端相关文件 push 时发布到 `gh-pages`
 - 产物：`reports/latest.html`（卡片式报告），`data/radar.db`（含 `price_points` 表；当前每个商品仅一个价格点，实际“同款新低”比较读取 `deals`，并非时间序列）
 
 ## 快速开始
@@ -56,6 +58,8 @@ powershell -ExecutionPolicy Bypass -File .\install_task.ps1 -Remove   # 卸载
 
 报告本身就是个自包含的 HTML：双击 `reports\latest.html` 就能看。
 
+新版卡通前端（线上同款）：`prototype/` 是源码，本机预览方法见 [prototype/README.md](prototype/README.md)。
+
 想用浏览器一直开着当面板：
 
 ```powershell
@@ -73,9 +77,10 @@ frp、或者把 `reports\latest.html` 传到静态托管（GitHub Pages / 对象
 
 这台机器关机也想继续抓，可以放到 GitHub 跑。仓库里已经带好 `.github/workflows/radar.yml`：
 
-- 每小时第 7 分钟跑一次 `python radar.py scan`
+- 每小时第 7 分钟跑一次 `python radar.py scan`（`workflow_dispatch` 或前端/配置相关文件的 push 也会触发）
 - 价格历史库用 Actions 缓存跨轮保留（缓存被回收就重新建库，不影响用）
-- 报告自动发到 **GitHub Pages**，得到一个公网地址，手机随时看
+- 扫描后由 `tools/build_site.py --out public` 重新导出 DB 快照并构建新版前端，再发布到 **GitHub Pages** 的 `gh-pages` 分支，得到一个公网地址，手机随时看
+- 旧的 `reports/latest.html` 仍供本机 `serve.py` 使用，不再发布到 Pages
 - 通知走 webhook（服务器上没有 Windows toast）
 
 ### 步骤
@@ -105,7 +110,7 @@ git push -u origin main
 - **境外 IP 可能被值得买风控**：runner 在美国，第一次跑要看日志里 `smzdm` 那几行有没有报错；
   如果被拦，退回本机跑（`install_task.ps1`）或换国内 VPS
 - **缓存不是长期存储**：7 天不跑就会被清，届时重新建库
-- 别把 `browser_profile/`、`config.json` 里的私密内容提交上去（`.gitignore` 已经排掉前者）
+- 别把 `browser_profile/` 提交上去；`config.json` 已跟踪但可能包含 webhook 私密地址，公开仓库里不要填真实 key（`.gitignore` 只排掉了前者）
 
 ### 在网页上改（不用敲命令）
 
@@ -123,7 +128,7 @@ python serve.py --lan      # 或双击 serve.bat
 
 手机连同一个 Wi-Fi 也能开：`http://<本机IP>:8765/settings`。
 
-> GitHub Pages 上那份报告是静态的，只能看不能改；要改阈值走本机这个页面。
+> GitHub Pages 上的新版前端是只读静态页，只能看不能改；要改阈值走本机这个页面。
 
 ## 判定规则
 
@@ -350,6 +355,9 @@ python radar.py test-notify
 │  └─ report.py          HTML 报告
 ├─ data\radar.db         价格历史
 ├─ reports\latest.html   最新报告
+├─ prototype\            新版前端源码（视觉规范与本地预览见其 README）
+├─ tools\build_site.py   新版前端构建脚本（扫描后写入 public\）
+├─ tests\                新版前端的构建/时区测试
 ├─ logs\scan.log         定时任务日志
 ├─ run_scan.bat          手动跑一轮（带日志）
 └─ install_task.ps1      注册计划任务
@@ -357,9 +365,9 @@ python radar.py test-notify
 
 ## 已知限制
 
-- 值得买的价格是**爆料时**的实付价，可能已失效/限地区/需用券，下单前点进详情核对
+- 值得买的价格取自 `article_price` 的**爆料标价**（不等同于经核验的最终实付价），可能已失效/限地区/需用券，下单前点进详情核对
 - 美团团购价随城市、账号（新人券/会员）浮动，报告里的价格是爆料人的价格
 - 同一商品不同爆料人价格不同，程序只留最低那条
 - 塔斯汀在值得买上的爆料量比麦当劳/肯德基少，命中会稀疏一些
 - **淘宝直播的代下单券**也会被抓进来（价格确实低，但要加客服代拍），不想要可以按 `platform` 过滤
-- 首次运行没有历史，「同款新低」要积累几次扫描后才有意义
+- `price_points` 当前每商品只有一个点；「同款新低」实际比较其他爆料的最低价，并非完整时间序列（详见 `DEAL_RADAR_AUDIT.md`）

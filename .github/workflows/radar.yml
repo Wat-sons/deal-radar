@@ -5,9 +5,13 @@ on:
     branches:
       - main
     paths:
-      - "prototype/**"
+      - "prototype/index.html"
+      - "prototype/css/**"
+      - "prototype/js/**"
+      - "prototype/assets/**"
       - "tools/build_site.py"
       - "tools/export_site_data.py"
+      - "tests/test_site_build.py"
       - ".github/workflows/radar.yml"
       - "radar/**"
       - "config.json"

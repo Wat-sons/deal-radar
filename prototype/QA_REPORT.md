@@ -1,4 +1,4 @@
-# DEAL RADAR · 视觉原型 QA REPORT
+# DEAL RADAR · 视觉与上线 QA REPORT
 
 > 日期：2026-12-20
 > 对象：`prototype/` 可运行原型
@@ -12,9 +12,9 @@
 **38 项自动检查全部 PASS。**
 默认桌面态、桌面品牌筛选态、桌面详情弹层、默认移动态共 4 次 axe-core 扫描均为 **0 violations**。
 
-本报告是 **Phase 02 原型的浏览器实测**，不是 Phase 04 上线前验收：
+本报告记录两段验证：§2–§7 是 **Phase 02 原型快照**的浏览器实测，§8 是 2026-12-20 上线后的 GitHub Pages 复核。它不是完整的 Phase 04 上线前验收：
 
-- 没有部署到 GitHub Pages，也没有修改现有 Actions。
+- Phase 02 阶段最初没有部署；随后新版已接入 Actions 并发布到 GitHub Pages（见 §8）。
 - 没有进行真人视觉评审、跨浏览器矩阵（Safari / Firefox / 真机）或正式压测。
 - 没有逐条验证外部来源页面是否仍可访问；已确认外链存在且带安全属性。
 
@@ -123,7 +123,7 @@
 
 ## 5. 无障碍细节
 
-- axe-core 默认规则覆盖：0 violations（3 个状态）。
+- axe-core 默认规则覆盖：0 violations（4 个状态）。
 - 键盘：Tab 可到跳过链接、导航、品牌贴纸、筛选、列表、分页和弹层；`Esc` 关闭移动菜单与 dialog；dialog 关闭后焦点返回触发元素。
 - 颜色：对 `--tomato` 的对比度做了调整（从 `#E6412E` 到 `#CC3223`），确保小号纸色文字达到 AA；亮番茄只留给装饰色块。所有文字色维持 ≥4.5:1（小字）或正常大字对比。
 - 触控：390px 下，所有可见 `a[href] / button / select / input / summary` 高度 ≥44px（规则加上 Footer 链接、Hero 爆炸贴按钮等）。
@@ -135,7 +135,7 @@
 | 项 | 状态 | 说明 |
 |---|---|---|
 | 人工视觉审美评审 | 待用户看 | 自动截图和几何检查不能判断“够不够潮、够不够好吃” |
-| 生产部署 / GitHub Pages | 未进行 | 这是 Phase 02 原型；现网仍是旧页面 |
+| 生产部署 / GitHub Pages | 已进行 | 2026-12-20 新版前端上线，见 §8；不是完整 Phase 04 终验 |
 | 采集 / 阈值规则变更 | 未改 | 原型只读快照 |
 | `newCount` | 未显示 | 原系统不持久化，导出为 `null`，没有填 0 |
 | 价格历史趋势 | 刻意不做 | `price_points` 每商品仅 1 条，不画假历史 |
@@ -143,9 +143,9 @@
 | `file://` 直接打开 | 部分可用 | 数据能读，但 Chrome 对本地字体有 CORS 限制，会退回系统字体；推荐 HTTP |
 | 真机触摸 / Safari / Firefox | 未测 | 只在 Chrome 159 headless 做 viewport 模拟与触屏标志 |
 | 视觉回归像素 diff | 未做 | 暂时没有基线比较系统；截图已归档 |
-| 连续多次数据刷新 | 未做 | 原型数据是静态快照；再次采集需重新导出 |
+| 连续多次数据刷新 | 未完整观察 | 本地原型用静态快照；线上在每次 Actions 扫描后重建，首轮发布已成功（见 §8） |
 
-## 7. 复跑
+## 7. 复跑（本地原型）
 
 ```powershell
 cd "D:\Claude Code project\projects\团购雷达\prototype"
@@ -157,3 +157,43 @@ node tests\verify-prototype.cjs
 ```
 
 验收脚本对数据计数做了动态计算；重新导出一份 `site-data.json` 后，计数和品牌提醒分布改变时仍可复跑，但截图/`qa-metrics` 需要同步刷新。
+
+## 8. 上线后复核（GitHub Pages）
+
+**部署**
+
+- 提交：`a36588c8dd21e20839175ef5f025f91c3379119b`（`feat: 接入新版前端自动发布`）
+- Actions run：<https://github.com/Wat-sons/deal-radar/actions/runs/50606103005>（`push` 触发，`Test site build` 成功）
+- 发布分支：`gh-pages` @ `c1c7529d6dd166d8e1846f37695f1b9dfdca5817`（`site update: deal radar frontend`）
+- 线上地址：<https://wat-sons.github.io/deal-radar/>
+- 复核时间：2026-12-20 17:15–17:17（Asia/Shanghai）；该次 Actions 扫描的 `lastScanAt = 2026-12-20T17:15:25`，发布数据 `generatedAt = 2026-12-20T17:15:25+08:00`
+
+**线上数据（发布当时的真实值）**
+
+| 项 | 值 |
+|---|---:|
+| 全库商品 | 1,097 |
+| 报告口径收录 | 866 |
+| 麦当劳 / 肯德基 / 塔斯汀 | 335 / 256 / 275 |
+| 24h 提醒 | 5 |
+
+**线上浏览器复核**
+
+- 页面标题变为：`Deal Radar! 团购雷达 · 今天，哪家最划算？`。
+- 1440px 视口加载成功：`#heroScopeCount = 866`、`#heroAlertCount = 5`、`#archiveCount = 筛出 866 条 · 第 1 / 109 页`；首张主推卡是当时真实的麦当劳 9.9 元提醒。
+- 品牌筛选（麦当劳）：在库数切到 335、档案切到 `筛出 335 条 · 第 1 / 42 页`，`aria-pressed=true`。
+- 搜索“帕尼尼”：切到 `筛出 66 条 · 第 1 / 9 页`；点击详情弹层打开，标题匹配；Esc 关闭；axe-core **0 violations**。
+- 390px 移动端：`scrollWidth=390`、菜单可开/关并能让焦点回菜单按钮、搜索入口能聚焦、详情弹层宽 354px；无控制台错误、无 failed request、无 4xx/5xx 资源。
+- 1440px 正常流程：0 console error、0 failed request、0 个 ≥400 的资源响应。
+
+**复核截图**
+
+- [live-deployed-1440.png](evidence/live-deployed-1440.png)
+- [live-deployed-390.png](evidence/live-deployed-390.png)
+- [live-deployed-390-dialog.png](evidence/live-deployed-390-dialog.png)
+
+**仍然成立的限制**
+
+- 这次上线后的 live 数据来自 GitHub Actions 的数据库缓存（1,097 / 866），与本目录 15:10 本地快照（1,046 / 784）不同；这是正常的双 DB 状态差，以线上 `lastScanAt` 为准。
+- 后续每次扫描仍会更新数据，线上快照可能和本报告数值不同。
+- 目前只复核了 Chrome 1440 与 390px；Safari、Firefox、真机和正式性能压测仍待 Phase 04。
