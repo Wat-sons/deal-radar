@@ -196,4 +196,35 @@ node tests\verify-prototype.cjs
 
 - 这次上线后的 live 数据来自 GitHub Actions 的数据库缓存（1,097 / 866），与本目录 15:10 本地快照（1,046 / 784）不同；这是正常的双 DB 状态差，以线上 `lastScanAt` 为准。
 - 后续每次扫描仍会更新数据，线上快照可能和本报告数值不同。
-- 目前只复核了 Chrome 1440 与 390px；Safari、Firefox、真机和正式性能压测仍待 Phase 04。
+- Chrome 下已进一步复核 320–1440px 的 13 个手机/平板视口（见 §9）；Safari、Firefox、真机和正式性能压测仍待 Phase 04。
+
+## 9. 手机 / 平板显示补充复核
+
+2026-12-20 17:45 起，对线上 <https://wat-sons.github.io/deal-radar/> 用 Chrome 159 的设备模拟补查了 13 个视口：
+
+| 设备档 | 视口（宽×高） |
+|---|---|
+| 手机竖屏 | 320×568、360×740、375×667、390×844、430×932 |
+| 手机横屏 | 844×390 |
+| 小平板 / 平板竖屏 | 600×960、768×1024、820×1180、900×1200 |
+| 平板横屏 / 桌面 | 1024×768、1180×820、1440×1000 |
+
+**结果**
+
+- 13 个视口的 `document.scrollWidth` 全部等于 `innerWidth`，没有页面级横向滚动或内容挤出视口。
+- 头部品牌/更新/搜索/菜单等可见兄弟控件之间无重叠；三张 Hero 品牌贴纸彼此不重叠，也不压住爆炸价签；爆炸价签内部文字全部在贴纸范围内。
+- 主推卡标题与食物插画无重叠；榜单、档案、提醒的长标题会换行，不撑破卡片。
+- 所有视口加载无 console error、无 failed request、无 4xx/5xx；字体与图片正常加载。
+- **768 / 820px 平板**：菜单可展开（不产生横向溢出），点击“最近提醒”后菜单关闭、`aria-expanded=false`、目标区顶部距视口 102px；品牌选择器为横向滑动 `scrollWidth=1090 > clientWidth 728/780`，品牌卡 350×330。
+- **320px 手机**：搜索“帕尼尼”→ 66 条；打开详情弹层宽度 284px，左右在视口内；`scrollWidth=320`，无溢出，关闭后恢复正常。
+- **390px 手机**：菜单、搜索聚焦、详情弹层宽 354px，均通过；无控制台错误。
+
+**截图**
+
+- [tablet-820-check.png](evidence/tablet-820-check.png)
+- [tablet-768-check.png](evidence/tablet-768-check.png)
+- [mobile-320-check.png](evidence/mobile-320-check.png)
+- [mobile-430-check.png](evidence/mobile-430-check.png)
+- [mobile-320-dialog-check.png](evidence/mobile-320-dialog-check.png)
+
+**边界**：以上是 Chrome headless 的 viewport + touch 模拟，不是 iPhone / iPad / Android 真机；Safari、Firefox、字体渲染差异和正式性能压测仍未验证。设备模拟下未发现“挤在一起、被裁掉、需要横向拖动整页、按钮被遮住”的显示问题。
