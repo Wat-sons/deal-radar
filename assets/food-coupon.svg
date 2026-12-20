@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="原创优惠券插画">
+  <ellipse cx="120" cy="215" rx="88" ry="11" fill="#2A1812" opacity=".14"/>
+  <g transform="rotate(-7 120 120)" stroke="#2A1812" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M47 64 L191 64 Q207 64 207 80 L207 102 A22 22 0 0 0 207 142 L207 168 Q207 184 191 184 L47 184 Q31 184 31 168 L31 142 A22 22 0 0 0 31 102 L31 80 Q31 64 47 64 Z" fill="#F7BB20"/>
+    <path d="M168 78 L168 170" fill="none" stroke-dasharray="5 12" stroke-width="7"/>
+    <path d="M83 143 L137 101" fill="none" stroke="#E6412E" stroke-width="14"/>
+    <circle cx="88" cy="103" r="17" fill="none" stroke="#E6412E" stroke-width="11"/>
+    <circle cx="133" cy="143" r="17" fill="none" stroke="#E6412E" stroke-width="11"/>
+    <path d="M181 122 L188 138 L205 141 L192 152 L195 169 L181 159 L166 169 L170 152 L157 141 L174 138 Z" fill="#FFF3DA" stroke-width="6"/>
+    <path d="M45 93 L58 93 M45 105 L51 105" fill="none" stroke="#A15E13" stroke-width="6"/>
+  </g>
+</svg>

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" role="img" aria-labelledby="title desc">
+  <title id="title">小雷达员 · 待机</title>
+  <desc id="desc">原创吉祥物小雷达员，戴红色雷达帽和耳机，背着购物篮，手持放大镜。</desc>
+
+  <!-- ground -->
+  <ellipse cx="300" cy="634" rx="178" ry="27" fill="#2A1812" opacity=".14"/>
+
+  <!-- basket on the back -->
+  <g stroke="#2A1812" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M414 427 C432 374 500 373 520 428" fill="none"/>
+    <path d="M426 422 C438 392 480 392 494 422" fill="none" stroke="#F7BB20" stroke-width="6"/>
+    <path d="M411 442 C402 475 409 526 431 557 C455 569 489 572 515 555 C537 522 538 475 525 442 Z" fill="#DB9856"/>
+    <path d="M398 420 L537 420 C544 420 548 428 548 438 C548 451 541 458 528 458 L405 458 C391 458 384 450 384 439 C384 427 391 420 398 420 Z" fill="#F7BB20"/>
+    <path d="M407 485 Q466 500 524 483" fill="none" stroke="#A96837" stroke-width="6"/>
+    <path d="M417 521 Q466 534 515 517" fill="none" stroke="#A96837" stroke-width="6"/>
+    <path d="M455 455 C452 486 451 526 458 552" fill="none" stroke="#A96837" stroke-width="6"/>
+    <path d="M492 457 C498 485 496 522 492 549" fill="none" stroke="#A96837" stroke-width="6"/>
+    <!-- peeking groceries -->
+    <path d="M436 419 C432 392 458 380 478 397 C479 373 505 374 510 400 L511 421 Z" fill="#75B47A"/>
+    <path d="M480 420 C474 399 490 377 509 382 C519 394 519 414 507 424 Z" fill="#FFF3DA"/>
+    <circle cx="516" cy="398" r="15" fill="#E8422E"/>
+    <path d="M513 393 L519 404" fill="none" stroke="#FFF3DA" stroke-width="5"/>
+  </g>
+
+  <!-- legs -->
+  <g stroke="#2A1812" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M216 497 C210 528 210 556 219 577 L276 577 C282 552 281 523 278 497 Z" fill="#E6412E"/>
+    <path d="M315 497 C311 526 313 553 320 577 L377 577 C384 548 381 520 375 497 Z" fill="#E6412E"/>
+    <path d="M196 571 C222 581 256 582 283 571 L288 604 C260 621 215 617 187 600 Z" fill="#2A1812"/>
+    <path d="M318 571 C343 582 378 581 400 570 L409 598 C383 617 338 620 309 604 Z" fill="#2A1812"/>
+    <path d="M191 600 C215 615 258 619 286 604 L285 619 C255 634 215 630 188 615 Z" fill="#F7BB20"/>
+    <path d="M307 604 C337 620 382 616 408 597 L413 612 C389 633 340 636 306 619 Z" fill="#F7BB20"/>
+  </g>
+
+  <!-- torso / cream hoodie -->
+  <g stroke="#2A1812" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M198 362 C162 411 159 473 190 518 C232 558 371 558 413 518 C443 471 438 409 403 362 C355 388 248 388 198 362 Z" fill="#FFF3DA"/>
+    <!-- overalls -->
+    <path d="M217 382 C204 424 197 467 191 502 C238 536 363 536 410 502 C404 466 397 423 385 382 C348 402 254 402 217 382 Z" fill="#E6412E"/>
+    <path d="M223 350 C231 366 237 380 242 394" fill="none" stroke-width="30"/>
+    <path d="M377 350 C370 367 363 380 358 394" fill="none" stroke-width="30"/>
+    <path d="M223 350 C231 366 237 380 242 394" fill="none" stroke="#F7BB20" stroke-width="17"/>
+    <path d="M377 350 C370 367 363 380 358 394" fill="none" stroke="#F7BB20" stroke-width="17"/>
+    <circle cx="231" cy="387" r="9" fill="#FFF3DA" stroke-width="5"/>
+    <circle cx="369" cy="387" r="9" fill="#FFF3DA" stroke-width="5"/>
+    <!-- bib pocket -->
+    <path d="M259 454 C279 444 321 444 341 454 L334 497 C311 512 288 512 266 497 Z" fill="#FFF3DA" stroke-width="7"/>
+    <circle cx="300" cy="470" r="12" fill="#F7BB20" stroke-width="5"/>
+    <path d="M285 484 Q300 498 315 484" fill="none" stroke-width="5"/>
+  </g>
+
+  <!-- crossbody strap -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M205 366 C263 393 355 429 428 452" stroke="#2A1812" stroke-width="28"/>
+    <path d="M205 366 C263 393 355 429 428 452" stroke="#A6653B" stroke-width="14"/>
+  </g>
+
+  <!-- head -->
+  <g stroke="#2A1812" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M135 247 C135 138 202 82 300 82 C398 82 465 138 465 247 C465 346 403 410 300 410 C197 410 135 346 135 247 Z" fill="#F7C29C"/>
+    <!-- ear muffs -->
+    <circle cx="141" cy="294" r="38" fill="#E6412E"/>
+    <circle cx="141" cy="294" r="21" fill="#F7BB20" stroke-width="7"/>
+    <circle cx="459" cy="294" r="38" fill="#E6412E"/>
+    <circle cx="459" cy="294" r="21" fill="#F7BB20" stroke-width="7"/>
+    <!-- radar beanie -->
+    <path d="M137 226 C137 132 197 78 300 78 C403 78 463 132 463 226 C393 197 207 197 137 226 Z" fill="#E6412E"/>
+    <path d="M137 213 C209 179 391 179 463 213 L463 252 C393 221 207 221 137 252 Z" fill="#F7BB20"/>
+    <circle cx="300" cy="168" r="29" fill="#FFF3DA" stroke-width="8"/>
+    <path d="M284 178 C287 164 313 164 316 178" fill="none" stroke-width="7"/>
+    <circle cx="300" cy="181" r="5" fill="#2A1812" stroke="none"/>
+    <!-- antenna -->
+    <path d="M377 104 C365 77 405 76 398 56 C391 37 425 43 424 20" fill="none" stroke-width="16"/>
+    <path d="M377 104 C365 77 405 76 398 56 C391 37 425 43 424 20" fill="none" stroke="#F7BB20" stroke-width="7"/>
+    <circle cx="425" cy="18" r="26" fill="#E6412E" stroke-width="9"/>
+    <path d="M418 1 L431 14 L423 18 L431 35" fill="none" stroke="#FFF3DA" stroke-width="7"/>
+    <path d="M461 4 Q489 22 474 49" fill="none" stroke="#4C9B62" stroke-width="9"/>
+    <path d="M484 0 Q526 24 506 62" fill="none" stroke="#4C9B62" stroke-width="9" opacity=".6"/>
+    <!-- hair tuft -->
+    <path d="M199 152 C184 126 200 109 215 125 C211 102 235 98 241 121 C252 106 267 117 263 134" fill="#2A1812" stroke-width="7"/>
+    <!-- face -->
+    <path d="M225 272 C242 260 263 258 281 265" fill="none" stroke-width="9"/>
+    <path d="M319 265 C338 258 359 260 376 272" fill="none" stroke-width="9"/>
+    <ellipse cx="252" cy="297" rx="14" ry="18" fill="#2A1812" stroke="none"/>
+    <ellipse cx="348" cy="297" rx="14" ry="18" fill="#2A1812" stroke="none"/>
+    <circle cx="247" cy="291" r="4.5" fill="#FFF3DA" stroke="none"/>
+    <circle cx="343" cy="291" r="4.5" fill="#FFF3DA" stroke="none"/>
+    <path d="M291 314 Q300 323 309 314" fill="none" stroke-width="8"/>
+    <path d="M264 337 Q300 364 336 337" fill="none" stroke-width="10"/>
+    <circle cx="211" cy="332" r="22" fill="#EF7D6C" stroke="none" opacity=".62"/>
+    <circle cx="389" cy="332" r="22" fill="#EF7D6C" stroke="none" opacity=".62"/>
+  </g>
+
+  <!-- right arm resting on hip -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M409 405 C482 398 505 473 442 502" stroke="#2A1812" stroke-width="74"/>
+    <path d="M409 405 C482 398 505 473 442 502" stroke="#FFF3DA" stroke-width="48"/>
+    <circle cx="435" cy="509" r="28" fill="#F7C29C" stroke="#2A1812" stroke-width="10"/>
+    <path d="M423 518 Q433 528 445 519" fill="none" stroke="#2A1812" stroke-width="6"/>
+  </g>
+
+  <!-- left arm + magnifying glass -->
+  <g stroke="#2A1812" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="72" cy="591" r="50" fill="#E1F4E6" stroke-width="14"/>
+    <circle cx="72" cy="591" r="33" fill="#CBE8D4" stroke="none" opacity=".7"/>
+    <path d="M46 569 Q57 549 79 544" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+    <path d="M105 553 L137 515" fill="none" stroke-width="25"/>
+    <path d="M105 553 L137 515" fill="none" stroke="#F7BB20" stroke-width="12"/>
+    <path d="M187 410 C156 425 142 464 145 503" fill="none" stroke-width="72"/>
+    <path d="M187 410 C156 425 142 464 145 503" fill="none" stroke="#FFF3DA" stroke-width="46"/>
+    <circle cx="145" cy="511" r="28" fill="#F7C29C" stroke-width="10"/>
+    <path d="M132 512 Q144 523 156 512" fill="none" stroke-width="6"/>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#F7BB20" stroke="#2A1812" stroke-width="7" stroke-linejoin="round">
+    <path d="M70 181 L79 199 L98 204 L81 213 L77 233 L66 215 L47 212 L61 200 Z"/>
+    <path d="M525 265 L531 278 L545 283 L531 289 L525 304 L518 289 L504 284 L519 277 Z" fill="#FFF3DA"/>
+  </g>
+</svg>

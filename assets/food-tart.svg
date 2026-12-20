@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="原创蛋挞插画">
+  <ellipse cx="120" cy="217" rx="82" ry="11" fill="#2A1812" opacity=".14"/>
+  <g stroke="#2A1812" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <!-- fluted crust -->
+    <path d="M41 127 Q37 157 45 176 Q54 194 64 183 Q73 206 88 193 Q99 215 115 199 Q130 217 145 199 Q160 213 172 193 Q189 205 196 183 Q208 193 199 170 Q205 155 200 128 Z" fill="#D58B3C"/>
+    <path d="M46 127 C57 104 183 104 195 127 C191 165 163 190 120 191 C77 190 49 165 46 127 Z" fill="#F8CC55"/>
+    <!-- creamy top -->
+    <ellipse cx="120" cy="127" rx="74" ry="28" fill="#FAD66D"/>
+    <path d="M51 126 Q120 148 189 126" fill="none" stroke="#D99B3F" stroke-width="6"/>
+    <!-- caramel spots -->
+    <g fill="#B46C27" stroke="none">
+      <ellipse cx="76" cy="126" rx="8" ry="5" transform="rotate(-14 76 126)"/>
+      <ellipse cx="168" cy="137" rx="7" ry="4" transform="rotate(10 168 137)"/>
+      <ellipse cx="118" cy="151" rx="6" ry="4"/>
+    </g>
+    <!-- face -->
+    <ellipse cx="98" cy="121" rx="5.5" ry="7" fill="#2A1812" stroke="none"/>
+    <ellipse cx="142" cy="121" rx="5.5" ry="7" fill="#2A1812" stroke="none"/>
+    <path d="M109 135 Q120 146 131 135" fill="none" stroke-width="6"/>
+    <circle cx="82" cy="136" r="10" fill="#EF7D6C" stroke="none" opacity=".55"/>
+    <circle cx="159" cy="136" r="10" fill="#EF7D6C" stroke="none" opacity=".55"/>
+  </g>
+</svg>

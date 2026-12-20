@@ -1,107 +1,490 @@
-<!doctype html><html lang='zh-CN'><head><meta charset='utf-8'>
-<meta name='viewport' content='width=device-width,initial-scale=1'>
-<title>团购雷达 · 白菜价</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#0f1115;color:#e8eaed;font:15px/1.6 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}
-.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 60px}
-h1{font-size:22px;margin:0 0 4px}
-.sub{color:#8b93a1;font-size:13px;margin-bottom:22px}
-.stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
-.chip{background:#191d24;border:1px solid #262c36;border-radius:999px;padding:6px 14px;font-size:13px;color:#c3c9d4}
-.chip b{color:#fff}
-h2{font-size:16px;margin:28px 0 12px;color:#cfd5df;font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
-.card{background:#161a21;border:1px solid #242a34;border-radius:14px;padding:16px 16px 14px;position:relative;overflow:hidden}
-.card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--c,#444)}
-.brand{display:inline-block;font-size:12px;padding:1px 8px;border-radius:6px;background:var(--c,#444);color:#fff;margin-bottom:8px}
-.title{font-size:14px;color:#e8eaed;margin-bottom:10px;min-height:42px}
-.price{font-size:26px;font-weight:700;color:#ffd166;line-height:1.1}
-.price small{font-size:13px;color:#8b93a1;text-decoration:line-through;margin-left:8px;font-weight:400}
-.meta{color:#7f8896;font-size:12px;margin-top:8px}
-.tags{margin-top:10px;display:flex;gap:6px;flex-wrap:wrap}
-.tag{font-size:11px;padding:2px 8px;border-radius:999px;background:#22170f;color:#ffb066;border:1px solid #3a2a1c}
-.tag.sku{background:#0f1d17;color:#6ee7a8;border-color:#1d3a2c}
-.tag.floor{background:#2a1214;color:#ff8b8b;border-color:#3d1a1e}
-.tag.discount{background:#151a2a;color:#8bb4ff;border-color:#1e2742}
-a{color:#7fb2ff;text-decoration:none;font-size:12px}
-a:hover{text-decoration:underline}
-table{width:100%;border-collapse:collapse;font-size:13px}
-th,td{padding:8px 10px;text-align:left;border-bottom:1px solid #1e242e}
-th{color:#8b93a1;font-weight:500;font-size:12px}
-td.p{color:#ffd166;font-weight:600;white-space:nowrap}
-.muted{color:#6c7480}
-.empty{color:#6c7480;padding:20px;border:1px dashed #2a313c;border-radius:12px}
-footer{margin-top:40px;color:#5f6673;font-size:12px}
-</style></head><body><div class='wrap'>
-<h1>团购雷达 · 白菜价</h1>
-<div class='sub'>生成于 2026-12-20 14:14　｜　只看 ¥50 以内的套餐　数据源：什么值得买（聚合美团 / 抖音 / 京东团购）</div>
-<div class='stats'><span class='chip'>本轮命中 <b>1</b></span><span class='chip'>套餐收录 <b>866</b></span><span class='chip'>本轮新增 <b>0</b></span><span class='chip'>库内全部 <b>1097</b></span><span class='chip'>麦当劳 <b>335</b></span><span class='chip'>塔斯汀 <b>275</b></span><span class='chip'>肯德基 <b>256</b></span></div>
-<div class='sub' style='margin-top:-10px'>阈值：麦当劳 ≤¥10（4+2 ≤42） · 肯德基 ≤¥10（4+2 ≤35） · 塔斯汀 ≤¥10（3+2/4+4/4+2/2+4 ≤30） · 全局 ≤¥50 · ≥¥3 · 塔斯汀·「3+2」≤¥20</div>
-<h2>🔥 本轮白菜价</h2>
-<div class='grid'>
-<div class='card' style='--c:#d92b2b'><span class='brand' style='--c:#d92b2b'>麦当劳</span><div class='title'>麦当劳 生菜蛋沙拉叠叠卷组合</div><div class='price'>¥9.9</div><div class='tags'><span class='tag floor'>≤ 白菜线 ¥10</span></div><div class='meta'>美团 · 12-15</div><div style='margin-top:8px'><a href='https://www.smzdm.com/p/187890092/' target='_blank'>去值得买看详情 ›</a></div></div>
-</div>
-<h2>⭐ 重点关注款（4+2 / 3+2 / 4+4）</h2>
-<table><tr><th>价格</th><th>品牌</th><th>商品</th><th>平台</th><th>时间</th><th></th></tr>
-<tr><td class='p'>¥23.9</td><td>塔斯汀</td><td>塔斯汀 3+2随心配TG2676</td><td class='muted'>美团</td><td class='muted'>2026-12-10</td><td><a href='https://www.smzdm.com/p/187625668/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥34.4</td><td>塔斯汀</td><td>塔斯汀 4+2双人餐TG2344</td><td class='muted'>美团</td><td class='muted'>2026-12-06</td><td><a href='https://www.smzdm.com/p/187378761/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥34.9</td><td>塔斯汀</td><td>塔斯汀 4+2随心选TG2489</td><td class='muted'>美团</td><td class='muted'>2026-12-10</td><td><a href='https://www.smzdm.com/p/187621010/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥36.9</td><td>塔斯汀</td><td>塔斯汀 4+4随心选TG2343</td><td class='muted'>美团</td><td class='muted'>2026-12-10</td><td><a href='https://www.smzdm.com/p/187620856/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥42.3</td><td>塔斯汀</td><td>塔斯汀 4+4随心选</td><td class='muted'>美团</td><td class='muted'>2026-12-15</td><td><a href='https://www.smzdm.com/p/187875083/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥26.9</td><td>肯德基</td><td>肯德基 帕尼尼4+2超值囤货装</td><td class='muted'>美团</td><td class='muted'>2026-12-11</td><td><a href='https://www.smzdm.com/p/187683318/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥34.9</td><td>肯德基</td><td>肯德基 元气随心配4+2</td><td class='muted'>美团</td><td class='muted'>2026-12-11</td><td><a href='https://www.smzdm.com/p/187685034/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥45.9</td><td>麦当劳</td><td>麦当劳 随心配4+2（周五-周日可核销）</td><td class='muted'>美团</td><td class='muted'>2026-12-14</td><td><a href='https://www.smzdm.com/p/187838380/' target='_blank'>详情</a></td></tr>
-</table>
-<h2>🔔 最近 24 小时提醒</h2>
-<table><tr><th>提醒于</th><th>价格</th><th>品牌</th><th>商品</th><th>触发原因</th><th></th></tr>
-<tr><td class='muted'>12-20 14:14</td><td class='p'>¥9.9</td><td>麦当劳</td><td>麦当劳 生菜蛋沙拉叠叠卷组合</td><td class='muted'>≤ 白菜线 ¥10</td><td><a href='https://www.smzdm.com/p/187890092/' target='_blank'>详情</a></td></tr>
-<tr><td class='muted'>12-20 08:54</td><td class='p'>¥26.8</td><td>肯德基</td><td>肯德基 冬日经典汉堡随心拼 5件套</td><td class='muted'>原价 ¥65，5.9 折</td><td><a href='https://www.smzdm.com/p/187567925/' target='_blank'>详情</a></td></tr>
-<tr><td class='muted'>12-20 08:54</td><td class='p'>¥9.9</td><td>肯德基</td><td>肯德基 元气1+1随心配两件套</td><td class='muted'>≤ 白菜线 ¥10</td><td><a href='https://www.smzdm.com/p/187914936/' target='_blank'>详情</a></td></tr>
-<tr><td class='muted'>12-20 08:54</td><td class='p'>¥48.9</td><td>肯德基</td><td>肯德基 超值全家桶</td><td class='muted'>同款新低（此前最低 ¥50.9，再降 ¥2.00）</td><td><a href='https://www.smzdm.com/p/187922996/' target='_blank'>详情</a></td></tr>
-<tr><td class='muted'>12-19 21:11</td><td class='p'>¥26.8</td><td>肯德基</td><td>肯德基 冬日经典汉堡随心拼 5件套</td><td class='muted'>原价 ¥65，5.9 折</td><td><a href='https://www.smzdm.com/p/187976052/' target='_blank'>详情</a></td></tr>
-</table>
-<h2>📋 最近抓到的团购（按时间）</h2>
-<table><tr><th>价格</th><th>品牌</th><th>商品</th><th>平台</th><th>时间</th><th></th></tr>
-<tr><td class='p'>¥43.42</td><td>肯德基</td><td>肯德基 吃不吃堡7件随心配</td><td class='muted'>美团</td><td class='muted'>2026-12-19</td><td><a href='https://www.smzdm.com/p/188070337/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥18.9</td><td>塔斯汀</td><td>塔斯汀 人气自选4件套 1份</td><td class='muted'>美团</td><td class='muted'></td><td><a href='https://www.smzdm.com/p/188040894/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥18.9</td><td>塔斯汀</td><td>塔斯汀 人气自选4件套（汉堡选1+小食选2+饮品选1）</td><td class='muted'>美团</td><td class='muted'></td><td><a href='https://www.smzdm.com/p/188039493/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥21.48</td><td>塔斯汀</td><td>塔斯汀 塔塔翅根桶 3对双享翅根 1人份</td><td class='muted'>美团</td><td class='muted'></td><td><a href='https://www.smzdm.com/p/188040404/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥21.48</td><td>塔斯汀</td><td>塔斯汀 塔塔翅根桶 3对双享翅根 1人份</td><td class='muted'>美团</td><td class='muted'></td><td><a href='https://www.smzdm.com/p/188040219/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥33.9</td><td>肯德基</td><td>肯德基 香辣鸡腿堡买1送1+新奥尔良烤鸡腿堡买1送1</td><td class='muted'>美团</td><td class='muted'></td><td><a href='https://www.smzdm.com/p/188032580/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥28</td><td>肯德基</td><td>肯德基 葡式蛋挞 6 只装+桂花风味酸梅汤</td><td class='muted'>美团</td><td class='muted'></td><td><a href='https://www.smzdm.com/p/187986620/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥24.4</td><td>肯德基</td><td>今日必买：肯德基 疯狂炸鸡餐 6件套</td><td class='muted'>美团</td><td class='muted'>2026-12-17</td><td><a href='https://www.smzdm.com/p/187970876/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥24.4</td><td>肯德基</td><td>今日必买：肯德基 冬日过瘾炸鸡畅选桶 5件套</td><td class='muted'>美团</td><td class='muted'>2026-12-17</td><td><a href='https://www.smzdm.com/p/187970149/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥26.8</td><td>肯德基</td><td>肯德基 冬日经典汉堡随心拼 5件套</td><td class='muted'>美团</td><td class='muted'>2026-12-17</td><td><a href='https://www.smzdm.com/p/187976052/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥26.8</td><td>肯德基</td><td>肯德基 冬日经典汉堡随心拼 5件套</td><td class='muted'>美团</td><td class='muted'>2026-12-17</td><td><a href='https://www.smzdm.com/p/187567925/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥9.9</td><td>肯德基</td><td>肯德基 元气1+1随心配两件套</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187914936/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥10.9</td><td>肯德基</td><td>肯德基 甜咸小食双拼（14-17点可用）</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187948309/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥11.9</td><td>麦当劳</td><td>麦当劳 双层脆鸡堡到店取餐</td><td class='muted'>淘宝</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187949091/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥17.9</td><td>肯德基</td><td>肯德基 2份招牌早餐主食芝士猪柳蛋帕尼尼</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187914852/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥19.8</td><td>肯德基</td><td>肯德基 下午也要醒着拼2+2</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187948037/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥19.9</td><td>肯德基</td><td>肯德基 OK三件套随心选（炸鸡/蛋挞可选）</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187914864/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥19.9</td><td>肯德基</td><td>肯德基 主食随心选OK三件套</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187914759/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥19.9</td><td>麦当劳</td><td>麦当劳 咸甜三拼超值组合</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187949364/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥19.9</td><td>麦当劳</td><td>麦当劳 官方旗舰店 麦香鸡3件套 单次券</td><td class='muted'>淘宝</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187949076/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥24.9</td><td>肯德基</td><td>肯德基 开工吃堡堡单人餐-到手4件</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187947998/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥26.9</td><td>麦当劳</td><td>麦当劳 官方旗舰店 畅享小食4件随心搭 单次券</td><td class='muted'>淘宝</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187949090/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥28.8</td><td>麦当劳</td><td>麦当劳 薯条四重奏</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187949316/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥29.9</td><td>肯德基</td><td>肯德基 冬日随心拼3+1</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187914833/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥31.9</td><td>肯德基</td><td>肯德基 汁汁和牛堡五件套</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187914878/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥34.9</td><td>麦当劳</td><td>移动端：达美乐披萨麦当劳汉堡炸鸡薯条自选套餐淘宝闪购券</td><td class='muted'>淘宝</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187927344/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥35</td><td>麦当劳</td><td>麦当劳 双层深海鳕鱼堡单人餐</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187949261/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥38</td><td>肯德基</td><td>肯德基 汁汁和牛堡1个+指定鸡堡2个</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187914871/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥39.9</td><td>麦当劳</td><td>麦当劳 BFF四宫格小食盘随心拼</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187949273/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥39.9</td><td>麦当劳</td><td>麦当劳 薄皮十翅根小鸡盒</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187948873/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥39.9</td><td>肯德基</td><td>肯德基 烤翅根香骨鸡双拼桶</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187947957/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥39.9</td><td>肯德基</td><td>肯德基 元气随心配4+2</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187947920/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥41.5</td><td>肯德基</td><td>肯德基 堡卷超值双人餐</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187922894/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥44.9</td><td>肯德基</td><td>肯德基 人气2+2+2</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187922928/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥46.9</td><td>麦当劳</td><td>麦当劳 官方旗舰店 翅堡超值双人餐 单次券</td><td class='muted'>淘宝</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187949077/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥47.9</td><td>麦当劳</td><td>麦当劳 堡堡脆汁鸡嗨皮双人餐</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187949335/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥48.9</td><td>肯德基</td><td>肯德基 超值全家桶</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187922996/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥49.9</td><td>肯德基</td><td>肯德基 超值双堡餐随心配</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187914839/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥49.9</td><td>麦当劳</td><td>麦当劳 脆汁鸡嗨翻双堡任选双人餐</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187949304/' target='_blank'>详情</a></td></tr>
-<tr><td class='p'>¥49.9</td><td>麦当劳</td><td>麦当劳 蘸酱堡堡炸鸡双人餐</td><td class='muted'>美团</td><td class='muted'>2026-12-16</td><td><a href='https://www.smzdm.com/p/187949285/' target='_blank'>详情</a></td></tr>
-</table>
-<footer>规则：跌破品牌白菜线 / 同款历史新低 / 原价 5 折以下（可选：低于同品类分位）。同一商品 24h 内只提醒一次。价格为值得买爆料实付价，下单前请自行核对。</footer></div></body></html>
+<!doctype html>
+<html lang="zh-CN" class="no-js is-loading">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFF3DA">
+  <title>Deal Radar! 团购雷达 · 今天，哪家最划算？</title>
+  <meta name="description" content="DEAL RADAR 团购雷达：在麦当劳、肯德基、塔斯汀之间，寻找值得买的团购套餐。真实来源、清楚标价、一眼看懂。">
+  <meta property="og:title" content="Deal Radar! 团购雷达 · 美食情报局">
+  <meta property="og:description" content="三家品牌，一个雷达。每天帮你扫描值得买的团购套餐。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/brand-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/deal-latin-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <!-- Loading / scanning state -->
+  <div class="loader" id="loader" role="status" aria-live="polite" aria-label="正在读取团购雷达数据">
+    <div class="loader__inner" id="loaderInner">
+      <div class="loader__radar" aria-hidden="true">
+        <span class="loader__ring loader__ring--a"></span>
+        <span class="loader__ring loader__ring--b"></span>
+        <span class="loader__sweep"></span>
+        <img src="assets/brand-mark.svg" alt="" width="56" height="56">
+      </div>
+      <img class="loader__mascot" src="assets/mascot-scan.svg" alt="" width="210" height="238">
+      <p class="loader__eyebrow">DEAL RADAR! / PRICE PATROL</p>
+      <p class="loader__title">雷达正在扫描…</p>
+      <p class="loader__sub">读取真实数据快照，整理白菜价信号。</p>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-stripe" aria-hidden="true"></div>
+    <div class="shell header-inner">
+      <a class="site-brand" href="#top">
+        <img src="assets/brand-mark.svg" width="52" height="52" alt="">
+        <span class="site-brand__copy">
+          <span class="site-brand__name">DEAL RADAR!</span>
+          <span class="site-brand__cn">团购雷达 · 白菜价情报站</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav">
+        <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="sr-only">打开导航</span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#deals">今日白菜价</a>
+        <a href="#brands">品牌专区</a>
+        <a href="#ranking">重点套餐榜</a>
+        <a href="#alerts">最近提醒</a>
+        <a href="#archive">团购档案</a>
+        <a href="#rules">价格规则</a>
+      </nav>
+
+      <div class="header-meta">
+        <span class="header-update" title="最近一次扫描入库的时间">
+          <span class="header-update__dot" aria-hidden="true"></span>
+          <span id="headerUpdated">读取中</span>
+        </span>
+        <button class="search-jump" id="searchJump" type="button" aria-label="搜索团购档案">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.2" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.4 15.4 21 21" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span>搜索</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="hero__grid shell">
+        <div class="hero__copy">
+          <div class="hero__topline">
+            <span class="label-tag label-tag--cream">PRICE PATROL · VOL. 01</span>
+            <span class="hero__edition">2026 / 美食情报局</span>
+          </div>
+
+          <p class="hero__kicker">
+            <span>麦当劳</span><b aria-hidden="true">×</b><span>肯德基</span><b aria-hidden="true">×</b><span>塔斯汀</span>
+          </p>
+
+          <h1 id="heroTitle">今天，<br><span class="hero__highlight">哪家</span>最划算？</h1>
+
+          <p class="hero__lede">每天巡一遍三大品牌的团购套餐，<br class="hero__break">把跌破白菜线的好价抓到你面前。</p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#deals">
+              先看今日白菜价
+              <span class="btn__icon" aria-hidden="true">↓</span>
+            </a>
+            <a class="btn btn--text" href="#archive">扫描全部团购 <span aria-hidden="true">↗</span></a>
+          </div>
+
+          <dl class="hero__ledger" aria-label="当前数据快照">
+            <div>
+              <dt>24H 提醒</dt>
+              <dd id="heroAlertCount">—</dd>
+            </div>
+            <div>
+              <dt>在库可比较</dt>
+              <dd id="heroScopeCount">—</dd>
+            </div>
+            <div>
+              <dt>数据更新</dt>
+              <dd class="hero__ledger-time" id="heroUpdated">—</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__stage">
+          <svg class="hero__backdrop" viewBox="0 0 620 620" aria-hidden="true">
+            <defs>
+              <pattern id="heroDots" width="17" height="17" patternUnits="userSpaceOnUse">
+                <circle cx="4" cy="4" r="2.2" fill="#FFF3DA" opacity=".35"/>
+              </pattern>
+              <clipPath id="heroBlobClip">
+                <path d="M59 349 C36 182 165 48 329 47 C492 46 598 170 582 345 C568 508 473 593 312 589 C158 586 74 505 59 349 Z"/>
+              </clipPath>
+            </defs>
+            <path d="M83 352 C64 193 184 81 326 75 C476 68 571 180 559 341 C547 493 453 562 315 563 C180 564 95 498 83 352 Z" fill="#F7BB20" stroke="#2A1812" stroke-width="9"/>
+            <path d="M59 349 C36 182 165 48 329 47 C492 46 598 170 582 345 C568 508 473 593 312 589 C158 586 74 505 59 349 Z" fill="#E6412E" stroke="#2A1812" stroke-width="10"/>
+            <rect x="35" y="35" width="560" height="560" fill="url(#heroDots)" clip-path="url(#heroBlobClip)"/>
+            <g fill="#FFF3DA" stroke="#2A1812" stroke-width="6" stroke-linejoin="round">
+              <path d="M76 311 L84 327 L101 330 L88 341 L85 358 L75 343 L58 338 L72 328 Z"/>
+              <path d="M555 103 L562 118 L578 121 L565 131 L562 148 L552 133 L536 129 L550 119 Z" fill="#F7BB20"/>
+              <path d="M499 523 L506 537 L522 540 L509 550 L506 566 L497 551 L481 547 L495 538 Z" fill="#F7BB20"/>
+            </g>
+            <g fill="none" stroke="#FFF3DA" stroke-width="8" stroke-linecap="round" opacity=".8">
+              <path d="M440 133 C475 155 497 189 505 226"/>
+              <path d="M475 114 C516 140 542 179 552 220"/>
+              <path d="M103 403 C112 439 132 470 158 492"/>
+            </g>
+          </svg>
+
+          <img class="hero__food hero__food--fries" src="assets/food-fries.svg" alt="" width="240" height="240">
+          <img class="hero__food hero__food--burger" src="assets/food-burger.svg" alt="" width="240" height="240">
+          <img class="hero__food hero__food--chicken" src="assets/food-chicken.svg" alt="" width="240" height="240">
+
+          <img class="hero__mascot" id="heroMascot" src="assets/mascot-excited.svg" width="600" height="680"
+               alt="原创吉祥物小雷达员举着放大镜庆祝发现好价">
+
+          <button class="hero-brand hero-brand--mcd" type="button" data-brand-pick="麦当劳" aria-pressed="false" aria-label="只看麦当劳的团购">
+            <span class="hero-brand__sticker">
+              <img src="assets/logos/mcdonalds-official.jpg" width="128" height="128" alt="麦当劳官方标志">
+            </span>
+            <span class="hero-brand__label">麦当劳</span>
+          </button>
+
+          <button class="hero-brand hero-brand--kfc" type="button" data-brand-pick="肯德基" aria-pressed="false" aria-label="只看肯德基的团购">
+            <span class="hero-brand__sticker hero-brand__sticker--wide">
+              <img src="assets/logos/kfc-official.png" width="179" height="67" alt="肯德基官方标志">
+            </span>
+            <span class="hero-brand__label">肯德基</span>
+          </button>
+
+          <button class="hero-brand hero-brand--tastien" type="button" data-brand-pick="塔斯汀" aria-pressed="false" aria-label="只看塔斯汀的团购">
+            <span class="hero-brand__sticker">
+              <img src="assets/logos/tastien-official-logo.png" width="320" height="320" alt="塔斯汀官方标志">
+            </span>
+            <span class="hero-brand__label">塔斯汀</span>
+          </button>
+
+          <span class="hero__sticker-note" aria-hidden="true">原创角色<br>不是品牌吉祥物</span>
+
+          <div class="hero__burst" id="heroBurst">
+            <img src="assets/burst-yellow.svg" width="240" height="240" alt="" class="hero__burst-bg">
+            <span class="hero__burst-tape" aria-hidden="true"></span>
+            <div class="hero__burst-text">
+              <span class="hero__burst-kicker" id="heroBurstKicker">TODAY'S BEST</span>
+              <strong class="hero__burst-price"><span class="hero__yen">¥</span><span id="heroBurstPrice">—</span></strong>
+              <span class="hero__burst-brand" id="heroBurstBrand">读取中</span>
+              <button class="hero__burst-link" id="heroBurstBtn" type="button" data-detail-id="" hidden>看这份情报 <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+
+          <p class="hero__scanning" id="heroScanning" aria-live="polite">
+            <span class="hero__scanning-mark" aria-hidden="true"></span>
+            <span id="heroScanningText">小雷达员正在扫描 3 家品牌</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>SCAN. COMPARE. SAVE.</span><i>✦</i>
+        <span>三家品牌 · 每日团购 · 白菜价情报</span><i>✦</i>
+        <span>DEAL RADAR! PRICE PATROL</span><i>✦</i>
+        <span>先看价格，再看别的</span><i>✦</i>
+        <span>SCAN. COMPARE. SAVE.</span><i>✦</i>
+        <span>三家品牌 · 每日团购 · 白菜价情报</span><i>✦</i>
+        <span>DEAL RADAR! PRICE PATROL</span><i>✦</i>
+        <span>先看价格，再看别的</span><i>✦</i>
+      </div>
+    </div>
+
+    <section class="section deals" id="deals" aria-labelledby="dealsTitle">
+      <div class="shell">
+        <header class="section-head">
+          <span class="section-num" aria-hidden="true">01</span>
+          <div class="section-head__copy">
+            <p class="section-kicker">GOOD DEALS / 今日必看</p>
+            <h2 id="dealsTitle">今日白菜价</h2>
+            <p class="section-desc">先看便宜的，再看别的。每张卡都能打开来源详情。</p>
+          </div>
+          <div class="section-head__aside" id="dealsAside"></div>
+        </header>
+        <div class="deals-layout" id="bestDeals" aria-live="polite"></div>
+        <p class="section-footnote">“今日”口径：最近 24 小时内记录到的提醒。价格为来源爆料标价，下单前请核对。</p>
+      </div>
+    </section>
+
+    <section class="section brands" id="brands" aria-labelledby="brandsTitle">
+      <div class="shell">
+        <header class="section-head section-head--dark">
+          <span class="section-num" aria-hidden="true">02</span>
+          <div class="section-head__copy">
+            <p class="section-kicker">THE BIG THREE / 三家比一比</p>
+            <h2 id="brandsTitle" class="display-font">今天想翻谁的牌？</h2>
+            <p class="section-desc">点一家品牌贴纸，全站的白菜价、重点榜和档案会一起切换。</p>
+          </div>
+          <div class="section-head__aside">
+            <button class="pill-btn pill-btn--dark" type="button" data-brand-pick="全部" aria-pressed="true" id="brandAllTop">全部品牌</button>
+          </div>
+        </header>
+
+        <div class="brand-picker" id="brandPicker" aria-label="品牌筛选"></div>
+
+        <div class="brand-status" id="brandStatus" aria-live="polite"></div>
+
+        <div class="brand-marquee" aria-hidden="true">
+          <span>GOLDEN ARCHES</span><i>✦</i><span>FRIED CHICKEN</span><i>✦</i><span>CHINESE BURGER</span><i>✦</i>
+          <span>GOLDEN ARCHES</span><i>✦</i><span>FRIED CHICKEN</span><i>✦</i><span>CHINESE BURGER</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ranking" id="ranking" aria-labelledby="rankingTitle">
+      <div class="shell">
+        <header class="section-head">
+          <span class="section-num" aria-hidden="true">03</span>
+          <div class="section-head__copy">
+            <p class="section-kicker">THE COMBO BOARD / 重点规格</p>
+            <h2 id="rankingTitle">重点套餐榜</h2>
+            <p class="section-desc">4+2、3+2、4+4…按标题里写明的组合找，不用猜。</p>
+          </div>
+          <div class="section-head__aside" id="rankingAside"></div>
+        </header>
+
+        <div class="toolbar" role="group" aria-label="重点套餐筛选">
+          <div class="chip-group" id="categoryChips" role="group" aria-label="套餐类别">
+            <button type="button" class="filter-chip" data-category="全部" aria-pressed="true">全部规格</button>
+            <button type="button" class="filter-chip" data-category="4+2" aria-pressed="false">4+2</button>
+            <button type="button" class="filter-chip" data-category="3+2" aria-pressed="false">3+2</button>
+            <button type="button" class="filter-chip" data-category="4+4" aria-pressed="false">4+4</button>
+          </div>
+          <label class="field">
+            <span>品牌</span>
+            <select id="rankingBrand">
+              <option value="全部">全部品牌</option>
+              <option value="麦当劳">麦当劳</option>
+              <option value="肯德基">肯德基</option>
+              <option value="塔斯汀">塔斯汀</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>平台</span>
+            <select id="rankingPlatform"><option value="全部">全部平台</option></select>
+          </label>
+          <label class="field">
+            <span>排序</span>
+            <select id="rankingSort">
+              <option value="price-asc">价格从低到高</option>
+              <option value="price-desc">价格从高到低</option>
+              <option value="pub-desc">最新发布</option>
+              <option value="seen-desc">最新采集</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="ranking-list" id="rankingList" aria-live="polite"></div>
+        <div class="ranking-foot">
+          <button class="btn btn--small btn--primary" type="button" id="rankingToggle" hidden>展开全部</button>
+          <span id="rankingFootnote"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alerts" id="alerts" aria-labelledby="alertsTitle">
+      <div class="shell">
+        <header class="section-head">
+          <span class="section-num" aria-hidden="true">04</span>
+          <div class="section-head__copy">
+            <p class="section-kicker">PRICE ALERT / 刚刚发生</p>
+            <h2 id="alertsTitle">降价情报站</h2>
+            <p class="section-desc">每条提醒都带上时间、触发原因和原始来源。</p>
+          </div>
+          <div class="section-head__aside" id="alertsAside"></div>
+        </header>
+
+        <div class="alerts-layout">
+          <aside class="alerts-poster" aria-label="降价情报说明">
+            <span class="alerts-poster__pin" aria-hidden="true"></span>
+            <p class="alerts-poster__top">PRICE<br>ALERT!</p>
+            <p class="alerts-poster__cn">降价<br>有迹可循</p>
+            <p class="alerts-poster__copy">最近 24 小时里，雷达记录到的每一次提醒。点开就能看到规则原文。</p>
+            <img src="assets/mascot-scan.svg" width="600" height="680" alt="" class="alerts-poster__mascot">
+            <span class="alerts-poster__stamp">LOOK<br>CLOSER!</span>
+          </aside>
+          <div class="alerts-main">
+            <div class="timeline" id="alertsList" aria-live="polite"></div>
+            <p class="section-footnote">提醒来自历史记录表，不是实时推送。已按同一爆料的最近一条提醒去重。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section archive" id="archive" aria-labelledby="archiveTitle">
+      <div class="shell">
+        <header class="section-head">
+          <span class="section-num" aria-hidden="true">05</span>
+          <div class="section-head__copy">
+            <p class="section-kicker">THE ARCHIVE / 全部团购</p>
+            <h2 id="archiveTitle">团购档案</h2>
+            <p class="section-desc">搜索、筛选、排序，再把每一份套餐的底细看清楚。</p>
+          </div>
+          <div class="section-head__aside" id="archiveAside"></div>
+        </header>
+
+        <div class="archive-panel">
+          <div class="archive-controls" role="search" aria-label="团购档案筛选">
+            <label class="field field--search">
+              <span>搜索套餐</span>
+              <span class="search-field">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.2" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.4 15.4 21 21" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+                <input id="archiveSearch" type="search" placeholder="搜套餐名、品牌或平台，例如：帕尼尼" autocomplete="off" aria-controls="archiveList">
+              </span>
+            </label>
+            <label class="field">
+              <span>品牌</span>
+              <select id="archiveBrand">
+                <option value="全部">全部品牌</option>
+                <option value="麦当劳">麦当劳</option>
+                <option value="肯德基">肯德基</option>
+                <option value="塔斯汀">塔斯汀</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>平台</span>
+              <select id="archivePlatform"><option value="全部">全部平台</option></select>
+            </label>
+            <label class="field">
+              <span>价格上限</span>
+              <select id="archiveMax">
+                <option value="50">¥50 以内</option>
+                <option value="30">¥30 以内</option>
+                <option value="20">¥20 以内</option>
+                <option value="10">¥10 以内</option>
+                <option value="0">不限价格</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>排序</span>
+              <select id="archiveSort">
+                <option value="pub-desc">最新发布</option>
+                <option value="seen-desc">最新采集</option>
+                <option value="price-asc">价格从低到高</option>
+                <option value="price-desc">价格从高到低</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="archive-bar">
+            <div class="scope-switch" role="group" aria-label="浏览范围">
+              <button type="button" data-scope="scope" aria-pressed="true" id="scopeScope">收录范围</button>
+              <button type="button" data-scope="all" aria-pressed="false" id="scopeAll">全库历史</button>
+            </div>
+            <p class="archive-count" id="archiveCount" role="status" aria-live="polite">正在整理档案…</p>
+          </div>
+
+          <div class="archive-list" id="archiveList" aria-live="polite"></div>
+
+          <nav class="pagination" id="archivePagination" aria-label="团购档案分页"></nav>
+        </div>
+
+        <p class="section-footnote">
+          当前收录范围沿用原站统计口径：价格 ≤ ¥50 且标记为套餐组合；其中可能包含代金券等非正餐条目。切到“全库历史”可看全部已入库爆料。
+        </p>
+      </div>
+    </section>
+
+    <section class="section rules" id="rules" aria-labelledby="rulesTitle">
+      <div class="shell">
+        <header class="section-head">
+          <span class="section-num" aria-hidden="true">06</span>
+          <div class="section-head__copy">
+            <p class="section-kicker">FIELD MANUAL / 价格规则</p>
+            <h2 id="rulesTitle">雷达是怎么判的？</h2>
+            <p class="section-desc">阈值来自配置文件；商品价格来自来源标价。规则讲清楚，才敢放心点。</p>
+          </div>
+          <div class="section-head__aside">
+            <span class="label-tag label-tag--lettuce">CONFIG SNAPSHOT</span>
+          </div>
+        </header>
+
+        <div class="rules-grid" id="rulesBrandGrid"></div>
+
+        <div class="rules-board">
+          <div class="rules-board__left">
+            <p class="section-kicker">ANY ONE HIT / 任意一条命中即提醒</p>
+            <h3>五种触发，五种说法</h3>
+            <p>没有命中任何一条，就不会进入“本轮白菜价”。</p>
+            <div class="rules-flow" id="rulesFlow"></div>
+          </div>
+          <aside class="rules-scope">
+            <h3>门槛清单</h3>
+            <div id="rulesScope"></div>
+            <p class="rules-scope__note" id="rulesWatch"></p>
+          </aside>
+        </div>
+
+        <div class="truth-box">
+          <div class="truth-box__stamp" aria-hidden="true">HONEST<br>DATA!</div>
+          <div>
+            <h3>数据诚实说明</h3>
+            <ul>
+              <li><strong>价格：</strong>显示的是来源快照里的爆料标价，不等于最终实付价；券后价、原价与预估价没有混用。</li>
+              <li><strong>历史：</strong>“同款新低”沿用现有判定原文。审计发现它对比的是同款其他爆料，并非完整时间序列；本页因此不画价格趋势，也不提供“历史低价”筛选。</li>
+              <li><strong>时效：</strong>更新时间为最近一次扫描入库时间；“今日白菜价”展示最近 24 小时提醒，不代表长期有效。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="colophon">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <a class="site-brand site-brand--footer" href="#top">
+          <img src="assets/brand-mark.svg" width="54" height="54" alt="">
+          <span class="site-brand__copy">
+            <span class="site-brand__name">DEAL RADAR!</span>
+            <span class="site-brand__cn">团购雷达 · 白菜价情报站</span>
+          </span>
+        </a>
+        <p class="footer-tag">SCAN. COMPARE. SAVE.<br>三家品牌，一个雷达。</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>继续扫描</h2>
+        <a href="#deals">今日白菜价</a>
+        <a href="#ranking">重点套餐榜</a>
+        <a href="#alerts">最近 24 小时提醒</a>
+        <a href="#rules">价格规则</a>
+      </div>
+
+      <div class="footer-col footer-col--legal">
+        <h2>独立，说明白</h2>
+        <p>独立价格信息聚合工具。<br>品牌商标仅用于商品来源识别。<br>与麦当劳、肯德基、塔斯汀无官方关联。</p>
+        <p>Logo 来自品牌官方网站；小雷达员与食物插画为本项目原创。价格与库存以下单页为准。</p>
+      </div>
+    </div>
+    <div class="shell footer-bottom">
+      <span>© <span id="footerYear">2026</span> DEAL RADAR / 美食情报局</span>
+      <span id="footerUpdated">数据更新 —</span>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="deal-dialog" id="dealDialog" aria-labelledby="dialogTitle">
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">这个视觉原型需要 JavaScript 才能读取真实数据快照、筛选和打开详情。</div>
+  </noscript>
+
+  <script defer src="js/utils.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

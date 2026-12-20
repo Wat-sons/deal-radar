@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="原创卷饼插画">
+  <ellipse cx="120" cy="216" rx="77" ry="11" fill="#2A1812" opacity=".14"/>
+  <g transform="rotate(-13 120 120)" stroke="#2A1812" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <!-- tortilla -->
+    <path d="M69 52 L171 52 L178 186 Q120 213 62 186 Z" fill="#F0C98D"/>
+    <path d="M91 162 Q98 179 109 168 M143 136 Q154 147 164 133" fill="none" stroke="#C88C4B" stroke-width="6"/>
+    <!-- fillings at the open top -->
+    <path d="M69 56 Q57 38 76 35 Q85 16 101 34 Q115 15 130 33 Q146 20 157 38 Q180 35 172 58 Z" fill="#67B16F"/>
+    <circle cx="91" cy="52" r="15" fill="#EBA251" stroke-width="7"/>
+    <circle cx="122" cy="46" r="17" fill="#D9802E" stroke-width="7"/>
+    <circle cx="151" cy="55" r="14" fill="#EBA251" stroke-width="7"/>
+    <path d="M106 61 Q113 51 124 62 Q134 53 143 63 Q128 78 106 61 Z" fill="#FFF3DA" stroke-width="6"/>
+    <!-- paper sleeve -->
+    <path d="M61 126 Q120 144 179 126 L176 185 Q120 211 64 185 Z" fill="#FFF3DA"/>
+    <path d="M64 139 Q120 158 176 139" fill="none" stroke="#E6412E" stroke-width="10"/>
+    <path d="M64 183 Q120 207 176 183" fill="none" stroke="#E6412E" stroke-width="7"/>
+    <!-- face on tortilla -->
+    <ellipse cx="103" cy="109" rx="5.5" ry="8" fill="#2A1812" stroke="none"/>
+    <ellipse cx="143" cy="109" rx="5.5" ry="8" fill="#2A1812" stroke="none"/>
+    <path d="M113 124 Q123 133 134 124" fill="none" stroke-width="6"/>
+    <!-- little star on sleeve -->
+    <path d="M119 160 L124 170 L136 172 L127 179 L129 192 L119 184 L109 192 L111 179 L102 172 L114 170 Z" fill="#F7BB20" stroke-width="5"/>
+  </g>
+</svg>

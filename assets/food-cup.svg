@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="原创饮品杯插画">
+  <ellipse cx="120" cy="218" rx="78" ry="11" fill="#2A1812" opacity=".14"/>
+  <g stroke="#2A1812" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <!-- straw -->
+    <path d="M139 92 L175 25" fill="none" stroke-width="24"/>
+    <path d="M139 92 L175 25" fill="none" stroke="#FFF3DA" stroke-width="12"/>
+    <path d="M148 77 L163 58" fill="none" stroke="#E6412E" stroke-width="11"/>
+    <!-- cup -->
+    <path d="M65 85 L178 85 L161 207 C143 225 96 225 79 207 Z" fill="#FFF3DA"/>
+    <path d="M73 133 L171 133 L164 186 Q121 207 80 186 Z" fill="#E6412E"/>
+    <path d="M69 104 Q120 119 174 104" fill="none" stroke="#F7BB20" stroke-width="10"/>
+    <!-- lid -->
+    <path d="M57 82 Q121 61 186 82 L184 101 Q122 111 58 101 Z" fill="#F7BB20"/>
+    <!-- face on red band -->
+    <ellipse cx="102" cy="154" rx="5.5" ry="7.5" fill="#FFF3DA" stroke="none"/>
+    <ellipse cx="140" cy="154" rx="5.5" ry="7.5" fill="#FFF3DA" stroke="none"/>
+    <path d="M111 170 Q121 180 132 170" fill="none" stroke="#FFF3DA" stroke-width="6"/>
+    <path d="M120 124 L125 134 L136 136 L127 143 L129 155 L120 148 L110 155 L112 143 L103 136 L115 134 Z" fill="#FFF3DA" stroke-width="4"/>
+  </g>
+</svg>
