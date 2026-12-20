@@ -1,0 +1,336 @@
+{
+  "startedAt": "2026-12-20T08:33:17.304Z",
+  "baseUrl": "http://127.0.0.1:5217/",
+  "snapshot": {
+    "generatedAt": "2026-12-20T15:10:11",
+    "lastScanAt": "2026-12-20T14:30:29",
+    "scopeCount": 784,
+    "allCount": 1046,
+    "alerts24h": 5,
+    "focusPoolCount": 31,
+    "focusCategories": [
+      "4+2",
+      "4+4",
+      "3+2",
+      "2+4"
+    ]
+  },
+  "checks": [
+    {
+      "name": "桌面初始加载",
+      "status": "PASS",
+      "detail": "提醒 5 / 在库 784 / 首卡 “肯德基 元气1+1随心配两件套…”"
+    },
+    {
+      "name": "外链安全属性",
+      "status": "PASS",
+      "detail": "6 个外部来源链接均为 _blank + noopener noreferrer"
+    },
+    {
+      "name": "桌面无横向溢出",
+      "status": "PASS",
+      "detail": "1440 / scrollWidth 1440"
+    },
+    {
+      "name": "桌面截图",
+      "status": "PASS",
+      "detail": "desktop-1440-hero.png / desktop-1440-full.png"
+    },
+    {
+      "name": "桌面 axe-core",
+      "status": "PASS",
+      "detail": "0 violations"
+    },
+    {
+      "name": "所有插画/Logo 加载",
+      "status": "PASS",
+      "detail": "58 张图片全部有 naturalWidth"
+    },
+    {
+      "name": "品牌筛选：肯德基",
+      "status": "PASS",
+      "detail": "提醒 4 / 在库 228"
+    },
+    {
+      "name": "品牌筛选后 axe-core",
+      "status": "PASS",
+      "detail": "0 violations"
+    },
+    {
+      "name": "无命中品牌空状态",
+      "status": "PASS",
+      "detail": "塔斯汀 → 不补假数据，显示扫描引导"
+    },
+    {
+      "name": "清除品牌回到全部",
+      "status": "PASS",
+      "detail": "计数与卡片恢复全站"
+    },
+    {
+      "name": "搜索入口",
+      "status": "PASS",
+      "detail": "滚动到档案，焦点进入搜索框"
+    },
+    {
+      "name": "档案搜索",
+      "status": "PASS",
+      "detail": "“帕尼尼” → 44 条"
+    },
+    {
+      "name": "档案价格降序排序",
+      "status": "PASS",
+      "detail": "26.9 ≥ 26.9 ≥ 26.9 ≥ 26.9 ≥ 26.9 ≥ 26.9 ≥ 26.9 ≥ 26.9"
+    },
+    {
+      "name": "档案空状态 + 清空筛选",
+      "status": "PASS",
+      "detail": "空状态可见，重置回 784 条 / 全部品牌"
+    },
+    {
+      "name": "收录范围 / 全库切换",
+      "status": "PASS",
+      "detail": "784 ↔ 1,046"
+    },
+    {
+      "name": "重点规格筛选：4+4",
+      "status": "PASS",
+      "detail": "显示 2 / 应有 2（首屏 6 条上限）"
+    },
+    {
+      "name": "榜单平台筛选：美团",
+      "status": "PASS",
+      "detail": "6 条可见行全部含平台名"
+    },
+    {
+      "name": "榜单价格降序 / 升序",
+      "status": "PASS",
+      "detail": "47.9 ≥ 46.9 ≥ 46.9 ≥ 45.9 ≥ 42.3 ≥ 41.9"
+    },
+    {
+      "name": "榜单展开 / 收起",
+      "status": "PASS",
+      "detail": "6 ↔ 31 条"
+    },
+    {
+      "name": "详情弹层 + axe",
+      "status": "PASS",
+      "detail": "打开、标题匹配、说明不画趋势；0 violations"
+    },
+    {
+      "name": "ESC 关闭弹层",
+      "status": "PASS",
+      "detail": "焦点回到触发按钮"
+    },
+    {
+      "name": "提醒详情 / 关闭按钮",
+      "status": "PASS",
+      "detail": "规则原文存在，关闭按钮有效"
+    },
+    {
+      "name": "档案分页",
+      "status": "PASS",
+      "detail": "第 2 页 98 页中，首页标题发生变化并切回"
+    },
+    {
+      "name": "档案品牌筛选 + 顶部清除芯片",
+      "status": "PASS",
+      "detail": "“肯德基” → 全部"
+    },
+    {
+      "name": "桌面控制台 / 网络请求",
+      "status": "PASS",
+      "detail": "0 console errors / 0 failed requests"
+    },
+    {
+      "name": "移动端无横向溢出 + 截图",
+      "status": "PASS",
+      "detail": "390 / mobile-390-hero.png / mobile-390-full.png"
+    },
+    {
+      "name": "移动端触控目标",
+      "status": "PASS",
+      "detail": "所有可见交互控件高度 ≥ 44px"
+    },
+    {
+      "name": "移动端 axe-core",
+      "status": "PASS",
+      "detail": "0 violations"
+    },
+    {
+      "name": "移动菜单",
+      "status": "PASS",
+      "detail": "打开/ESC/焦点恢复；锚点滚动后 #alerts top=86px"
+    },
+    {
+      "name": "移动品牌选择器",
+      "status": "PASS",
+      "detail": "横向滑动容器 scrollWidth 953 > clientWidth 366"
+    },
+    {
+      "name": "移动搜索入口",
+      "status": "PASS",
+      "detail": "滚动到档案并聚焦搜索框"
+    },
+    {
+      "name": "移动详情弹层",
+      "status": "PASS",
+      "detail": "宽度 354px，未超出视口"
+    },
+    {
+      "name": "移动档案品牌同步",
+      "status": "PASS",
+      "detail": "切到麦当劳后计数一致，再切回全部"
+    },
+    {
+      "name": "移动端控制台 / 网络请求",
+      "status": "PASS",
+      "detail": "0 console errors / 0 failed requests"
+    },
+    {
+      "name": "多宽度横向溢出扫描",
+      "status": "PASS",
+      "detail": "1440 / 1280 / 1041 / 1024 / 900 / 820 / 768 / 430 / 390 / 360 / 320 全部 scrollWidth ≤ viewport"
+    },
+    {
+      "name": "prefers-reduced-motion",
+      "status": "PASS",
+      "detail": "ticker/mascot 动画关闭、滚动即时，弹层仍可操作"
+    },
+    {
+      "name": "数据加载失败状态",
+      "status": "PASS",
+      "detail": "页内错误层 + 重试按钮出现"
+    },
+    {
+      "name": "空数据库状态",
+      "status": "PASS",
+      "detail": "无商品/无提醒：Hero 不填价格，四个区块都有空状态，0 条"
+    }
+  ],
+  "log": [
+    "PASS  桌面初始加载 — 提醒 5 / 在库 784 / 首卡 “肯德基 元气1+1随心配两件套…”",
+    "PASS  外链安全属性 — 6 个外部来源链接均为 _blank + noopener noreferrer",
+    "PASS  桌面无横向溢出 — 1440 / scrollWidth 1440",
+    "PASS  桌面截图 — desktop-1440-hero.png / desktop-1440-full.png",
+    "PASS  桌面 axe-core — 0 violations",
+    "PASS  所有插画/Logo 加载 — 58 张图片全部有 naturalWidth",
+    "PASS  品牌筛选：肯德基 — 提醒 4 / 在库 228",
+    "PASS  品牌筛选后 axe-core — 0 violations",
+    "PASS  无命中品牌空状态 — 塔斯汀 → 不补假数据，显示扫描引导",
+    "PASS  清除品牌回到全部 — 计数与卡片恢复全站",
+    "PASS  搜索入口 — 滚动到档案，焦点进入搜索框",
+    "PASS  档案搜索 — “帕尼尼” → 44 条",
+    "PASS  档案价格降序排序 — 26.9 ≥ 26.9 ≥ 26.9 ≥ 26.9 ≥ 26.9 ≥ 26.9 ≥ 26.9 ≥ 26.9",
+    "PASS  档案空状态 + 清空筛选 — 空状态可见，重置回 784 条 / 全部品牌",
+    "PASS  收录范围 / 全库切换 — 784 ↔ 1,046",
+    "PASS  重点规格筛选：4+4 — 显示 2 / 应有 2（首屏 6 条上限）",
+    "PASS  榜单平台筛选：美团 — 6 条可见行全部含平台名",
+    "PASS  榜单价格降序 / 升序 — 47.9 ≥ 46.9 ≥ 46.9 ≥ 45.9 ≥ 42.3 ≥ 41.9",
+    "PASS  榜单展开 / 收起 — 6 ↔ 31 条",
+    "PASS  详情弹层 + axe — 打开、标题匹配、说明不画趋势；0 violations",
+    "PASS  ESC 关闭弹层 — 焦点回到触发按钮",
+    "PASS  提醒详情 / 关闭按钮 — 规则原文存在，关闭按钮有效",
+    "PASS  档案分页 — 第 2 页 98 页中，首页标题发生变化并切回",
+    "PASS  档案品牌筛选 + 顶部清除芯片 — “肯德基” → 全部",
+    "PASS  桌面控制台 / 网络请求 — 0 console errors / 0 failed requests",
+    "PASS  移动端无横向溢出 + 截图 — 390 / mobile-390-hero.png / mobile-390-full.png",
+    "PASS  移动端触控目标 — 所有可见交互控件高度 ≥ 44px",
+    "PASS  移动端 axe-core — 0 violations",
+    "PASS  移动菜单 — 打开/ESC/焦点恢复；锚点滚动后 #alerts top=86px",
+    "PASS  移动品牌选择器 — 横向滑动容器 scrollWidth 953 > clientWidth 366",
+    "PASS  移动搜索入口 — 滚动到档案并聚焦搜索框",
+    "PASS  移动详情弹层 — 宽度 354px，未超出视口",
+    "PASS  移动档案品牌同步 — 切到麦当劳后计数一致，再切回全部",
+    "PASS  移动端控制台 / 网络请求 — 0 console errors / 0 failed requests",
+    "PASS  多宽度横向溢出扫描 — 1440 / 1280 / 1041 / 1024 / 900 / 820 / 768 / 430 / 390 / 360 / 320 全部 scrollWidth ≤ viewport",
+    "PASS  prefers-reduced-motion — ticker/mascot 动画关闭、滚动即时，弹层仍可操作",
+    "PASS  数据加载失败状态 — 页内错误层 + 重试按钮出现",
+    "PASS  空数据库状态 — 无商品/无提醒：Hero 不填价格，四个区块都有空状态，0 条"
+  ],
+  "axe": {
+    "desktop": 0,
+    "desktopBrandFiltered": 0,
+    "desktopDialog": 0,
+    "mobile": 0
+  },
+  "desktopHeight": 7837,
+  "mobileAlertsTop": 86,
+  "responsive": [
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "h": 7837
+    },
+    {
+      "width": 1280,
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "h": 7808
+    },
+    {
+      "width": 1041,
+      "scrollWidth": 1041,
+      "innerWidth": 1041,
+      "h": 7502
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "innerWidth": 1024,
+      "h": 7851
+    },
+    {
+      "width": 900,
+      "scrollWidth": 900,
+      "innerWidth": 900,
+      "h": 9459
+    },
+    {
+      "width": 820,
+      "scrollWidth": 820,
+      "innerWidth": 820,
+      "h": 9418
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "h": 9419
+    },
+    {
+      "width": 430,
+      "scrollWidth": 430,
+      "innerWidth": 430,
+      "h": 11127
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "h": 11228
+    },
+    {
+      "width": 360,
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "h": 11511
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "innerWidth": 320,
+      "h": 12139
+    }
+  ],
+  "reducedMotion": {
+    "media": true,
+    "tickerAnimation": "none",
+    "mascotAnimation": "none",
+    "scrollBehavior": "auto"
+  },
+  "errorState": true,
+  "emptyDataset": true,
+  "passed": 38,
+  "finishedAt": "2026-12-20T08:35:59.642Z"
+}

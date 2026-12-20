@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="原创汉堡插画">
+  <ellipse cx="120" cy="218" rx="84" ry="11" fill="#2A1812" opacity=".14"/>
+  <g stroke="#2A1812" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <!-- bottom bun -->
+    <path d="M44 162 C43 190 69 203 120 203 C171 203 197 190 196 162 Z" fill="#EBA251"/>
+    <path d="M65 183 Q120 196 175 183" fill="none" stroke="#FFD38A" stroke-width="6"/>
+    <!-- patty -->
+    <rect x="36" y="133" width="168" height="29" rx="14" fill="#804524"/>
+    <path d="M64 147 Q82 142 98 148 M137 151 Q157 144 178 149" fill="none" stroke="#B36B39" stroke-width="6"/>
+    <!-- cheese -->
+    <path d="M42 118 L198 118 L204 130 Q203 138 194 135 L176 129 L171 149 Q169 157 159 153 L145 147 L137 153 L126 131 L84 131 L69 147 L58 144 L53 133 L36 138 Z" fill="#F7BB20"/>
+    <!-- lettuce -->
+    <path d="M38 107 Q50 93 63 106 Q75 91 91 105 Q105 91 120 104 Q135 90 150 104 Q165 92 180 105 Q193 95 204 108 L200 126 Q181 115 168 128 Q148 115 129 128 Q108 115 89 129 Q67 115 41 127 Z" fill="#67B16F"/>
+    <!-- tomato -->
+    <path d="M51 100 Q120 84 190 100 L190 118 Q120 103 50 118 Z" fill="#E6412E"/>
+    <!-- top bun -->
+    <path d="M35 113 C35 56 73 23 120 23 C167 23 205 56 205 113 C161 126 79 126 35 113 Z" fill="#F1A955"/>
+    <path d="M59 72 Q79 42 112 37" fill="none" stroke="#FFD38A" stroke-width="8"/>
+    <!-- sesame -->
+    <g fill="#FFF3DA" stroke="none">
+      <ellipse cx="79" cy="87" rx="4" ry="7" transform="rotate(-22 79 87)"/>
+      <ellipse cx="109" cy="50" rx="4" ry="7" transform="rotate(18 109 50)"/>
+      <ellipse cx="150" cy="49" rx="4" ry="7" transform="rotate(30 150 49)"/>
+      <ellipse cx="181" cy="88" rx="4" ry="7" transform="rotate(30 181 88)"/>
+    </g>
+    <!-- face -->
+    <ellipse cx="92" cy="82" rx="5.5" ry="8" fill="#2A1812" stroke="none"/>
+    <ellipse cx="148" cy="82" rx="5.5" ry="8" fill="#2A1812" stroke="none"/>
+    <path d="M106 98 Q120 110 134 98" fill="none" stroke-width="7"/>
+    <circle cx="76" cy="98" r="10" fill="#EF7D6C" stroke="none" opacity=".58"/>
+    <circle cx="164" cy="98" r="10" fill="#EF7D6C" stroke="none" opacity=".58"/>
+  </g>
+</svg>

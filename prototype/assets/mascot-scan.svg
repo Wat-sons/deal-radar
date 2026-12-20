@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" role="img" aria-labelledby="title desc">
+  <title id="title">小雷达员 · 认真扫描</title>
+  <desc id="desc">小雷达员把放大镜举到眼前，专注地扫描价格信号。</desc>
+
+  <ellipse cx="300" cy="635" rx="174" ry="26" fill="#2A1812" opacity=".14"/>
+  <g fill="none" stroke="#4C9B62" stroke-width="12" stroke-linecap="round" opacity=".7">
+    <path d="M44 628 C80 603 126 592 170 592"/>
+    <path d="M37 579 C68 607 105 622 146 629"/>
+  </g>
+
+  <!-- basket -->
+  <g stroke="#2A1812" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M414 427 C432 374 500 373 520 428" fill="none"/>
+    <path d="M426 422 C438 392 480 392 494 422" fill="none" stroke="#F7BB20" stroke-width="6"/>
+    <path d="M413 442 C404 475 411 526 433 557 C457 569 491 572 517 555 C539 522 540 475 527 442 Z" fill="#DB9856"/>
+    <path d="M400 420 L539 420 C546 420 550 428 550 438 C550 451 543 458 530 458 L407 458 C393 458 386 450 386 439 C386 427 393 420 400 420 Z" fill="#F7BB20"/>
+    <path d="M409 485 Q468 500 526 483" fill="none" stroke="#A96837" stroke-width="6"/>
+    <path d="M419 521 Q468 534 517 517" fill="none" stroke="#A96837" stroke-width="6"/>
+    <path d="M457 455 C454 486 453 526 460 552" fill="none" stroke="#A96837" stroke-width="6"/>
+    <path d="M494 457 C500 485 498 522 494 549" fill="none" stroke="#A96837" stroke-width="6"/>
+    <path d="M438 419 C434 392 460 380 480 397 C481 373 507 374 512 400 L513 421 Z" fill="#75B47A"/>
+    <path d="M482 420 C476 399 492 377 511 382 C521 394 521 414 509 424 Z" fill="#FFF3DA"/>
+  </g>
+
+  <!-- legs -->
+  <g stroke="#2A1812" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M212 497 C205 526 209 554 220 577 L278 577 C284 552 282 523 278 497 Z" fill="#E6412E"/>
+    <path d="M312 497 C309 525 314 553 323 577 L379 577 C383 548 379 520 373 497 Z" fill="#E6412E"/>
+    <path d="M193 571 C219 581 254 582 283 571 L288 604 C259 621 212 617 184 600 Z" fill="#2A1812"/>
+    <path d="M317 571 C343 582 377 581 400 570 L409 598 C382 617 336 620 307 604 Z" fill="#2A1812"/>
+    <path d="M188 600 C213 615 257 619 286 604 L285 619 C254 634 212 630 185 615 Z" fill="#F7BB20"/>
+    <path d="M305 604 C336 620 382 616 408 597 L413 612 C388 633 337 636 304 619 Z" fill="#F7BB20"/>
+  </g>
+
+  <!-- torso -->
+  <g stroke="#2A1812" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M195 360 C159 409 156 472 187 518 C229 559 372 559 415 518 C445 471 440 407 405 360 C357 386 245 386 195 360 Z" fill="#FFF3DA"/>
+    <path d="M217 382 C204 424 197 467 191 502 C238 536 363 536 410 502 C404 466 397 423 385 382 C348 402 254 402 217 382 Z" fill="#E6412E"/>
+    <path d="M223 350 C231 366 237 380 242 394" fill="none" stroke-width="30"/>
+    <path d="M377 350 C370 367 363 380 358 394" fill="none" stroke-width="30"/>
+    <path d="M223 350 C231 366 237 380 242 394" fill="none" stroke="#F7BB20" stroke-width="17"/>
+    <path d="M377 350 C370 367 363 380 358 394" fill="none" stroke="#F7BB20" stroke-width="17"/>
+    <circle cx="231" cy="387" r="9" fill="#FFF3DA" stroke-width="5"/>
+    <circle cx="369" cy="387" r="9" fill="#FFF3DA" stroke-width="5"/>
+    <path d="M259 454 C279 444 321 444 341 454 L334 497 C311 512 288 512 266 497 Z" fill="#FFF3DA" stroke-width="7"/>
+    <path d="M282 477 L318 477 M286 489 L314 489" fill="none" stroke-width="6"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M205 366 C263 393 355 429 428 452" stroke="#2A1812" stroke-width="28"/>
+    <path d="M205 366 C263 393 355 429 428 452" stroke="#A6653B" stroke-width="14"/>
+  </g>
+
+  <!-- head (slightly tilted forward) -->
+  <g stroke="#2A1812" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M135 247 C135 138 202 82 300 82 C398 82 465 138 465 247 C465 346 403 410 300 410 C197 410 135 346 135 247 Z" fill="#F7C29C"/>
+    <circle cx="141" cy="294" r="38" fill="#E6412E"/>
+    <circle cx="141" cy="294" r="21" fill="#F7BB20" stroke-width="7"/>
+    <circle cx="459" cy="294" r="38" fill="#E6412E"/>
+    <circle cx="459" cy="294" r="21" fill="#F7BB20" stroke-width="7"/>
+    <path d="M137 226 C137 132 197 78 300 78 C403 78 463 132 463 226 C393 197 207 197 137 226 Z" fill="#E6412E"/>
+    <path d="M137 213 C209 179 391 179 463 213 L463 252 C393 221 207 221 137 252 Z" fill="#F7BB20"/>
+    <circle cx="300" cy="168" r="29" fill="#FFF3DA" stroke-width="8"/>
+    <path d="M284 178 C287 164 313 164 316 178" fill="none" stroke-width="7"/>
+    <circle cx="300" cy="181" r="5" fill="#2A1812" stroke="none"/>
+    <path d="M377 104 C365 77 405 76 398 56 C391 37 425 43 424 20" fill="none" stroke-width="16"/>
+    <path d="M377 104 C365 77 405 76 398 56 C391 37 425 43 424 20" fill="none" stroke="#F7BB20" stroke-width="7"/>
+    <circle cx="425" cy="18" r="27" fill="#E6412E" stroke-width="9"/>
+    <path d="M418 1 L431 14 L423 18 L431 35" fill="none" stroke="#FFF3DA" stroke-width="7"/>
+    <path d="M461 4 Q489 22 474 49" fill="none" stroke="#4C9B62" stroke-width="9"/>
+    <path d="M484 0 Q526 24 506 62" fill="none" stroke="#4C9B62" stroke-width="9" opacity=".6"/>
+    <path d="M199 152 C184 126 200 109 215 125 C211 102 235 98 241 121 C252 106 267 117 263 134" fill="#2A1812" stroke-width="7"/>
+    <!-- focused face -->
+    <path d="M224 277 C240 266 260 265 279 273" fill="none" stroke-width="10"/>
+    <path d="M322 270 C339 261 361 264 378 276" fill="none" stroke-width="10"/>
+    <ellipse cx="253" cy="301" rx="13" ry="16" fill="#2A1812" stroke="none"/>
+    <ellipse cx="350" cy="299" rx="13" ry="16" fill="#2A1812" stroke="none"/>
+    <circle cx="248" cy="295" r="4" fill="#FFF3DA" stroke="none"/>
+    <circle cx="345" cy="293" r="4" fill="#FFF3DA" stroke="none"/>
+    <path d="M291 317 Q300 324 310 316" fill="none" stroke-width="8"/>
+    <path d="M280 345 Q300 333 320 345" fill="none" stroke-width="10"/>
+    <circle cx="210" cy="332" r="22" fill="#EF7D6C" stroke="none" opacity=".55"/>
+    <circle cx="390" cy="332" r="22" fill="#EF7D6C" stroke="none" opacity=".55"/>
+  </g>
+
+  <!-- left arm on hip -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M409 405 C482 398 505 473 442 502" stroke="#2A1812" stroke-width="74"/>
+    <path d="M409 405 C482 398 505 473 442 502" stroke="#FFF3DA" stroke-width="48"/>
+    <circle cx="435" cy="509" r="28" fill="#F7C29C" stroke="#2A1812" stroke-width="10"/>
+  </g>
+
+  <!-- magnifying glass in front of the right eye -->
+  <g>
+    <circle cx="357" cy="298" r="62" fill="#E1F4E6" fill-opacity=".62" stroke="#2A1812" stroke-width="14"/>
+    <circle cx="357" cy="298" r="42" fill="#CBE8D4" fill-opacity=".35"/>
+    <path d="M405 340 L449 378" fill="none" stroke="#2A1812" stroke-width="28" stroke-linecap="round"/>
+    <path d="M405 340 L449 378" fill="none" stroke="#F7BB20" stroke-width="14" stroke-linecap="round"/>
+    <path d="M323 288 Q334 264 357 260" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M417 402 C465 400 492 371 459 355" stroke="#2A1812" stroke-width="70"/>
+      <path d="M417 402 C465 400 492 371 459 355" stroke="#FFF3DA" stroke-width="45"/>
+      <circle cx="455" cy="367" r="29" fill="#F7C29C" stroke="#2A1812" stroke-width="10"/>
+    </g>
+  </g>
+
+  <!-- scan marks -->
+  <g fill="none" stroke="#2A1812" stroke-width="9" stroke-linecap="round">
+    <path d="M432 238 L455 220"/>
+    <path d="M444 268 L476 262"/>
+    <path d="M428 204 L446 179"/>
+  </g>
+  <g fill="#F7BB20" stroke="#2A1812" stroke-width="7" stroke-linejoin="round">
+    <path d="M527 108 L534 124 L552 127 L538 137 L535 155 L525 139 L507 134 L521 126 Z"/>
+  </g>
+</svg>

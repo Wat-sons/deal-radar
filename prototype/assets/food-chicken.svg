@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="原创炸鸡插画">
+  <ellipse cx="119" cy="215" rx="82" ry="11" fill="#2A1812" opacity=".14"/>
+  <g stroke="#2A1812" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <!-- lettuce garnish -->
+    <path d="M131 173 Q155 154 182 165 Q179 189 155 197 Q139 199 128 191 Z" fill="#67B16F"/>
+    <path d="M143 183 Q158 170 170 179" fill="none" stroke="#2E6E47" stroke-width="5"/>
+    <!-- bone -->
+    <path d="M168 151 L213 191" fill="none" stroke-width="34"/>
+    <path d="M168 151 L213 191" fill="none" stroke="#FFF3DA" stroke-width="18"/>
+    <path d="M205 188 Q225 176 231 196 Q226 213 209 207 Q193 216 189 199" fill="#FFF3DA" stroke-width="8"/>
+    <!-- crispy meat -->
+    <path d="M54 125 C49 79 86 44 137 46 C180 47 207 79 193 120 C181 156 141 180 101 172 C73 167 57 150 54 125 Z" fill="#ECA542"/>
+    <path d="M78 83 Q94 61 121 58 M146 67 Q170 74 176 98 M74 142 Q90 160 112 161" fill="none" stroke="#FFD27F" stroke-width="7"/>
+    <!-- crispy bumps -->
+    <g fill="#D3862A" stroke="none" opacity=".85">
+      <circle cx="77" cy="116" r="8"/>
+      <circle cx="88" cy="137" r="7"/>
+      <circle cx="121" cy="152" r="8"/>
+      <circle cx="171" cy="121" r="7"/>
+      <circle cx="158" cy="145" r="6"/>
+    </g>
+    <!-- face -->
+    <ellipse cx="111" cy="107" rx="6" ry="8" fill="#2A1812" stroke="none"/>
+    <ellipse cx="149" cy="105" rx="6" ry="8" fill="#2A1812" stroke="none"/>
+    <path d="M119 127 Q132 138 145 123" fill="none" stroke-width="7"/>
+    <circle cx="97" cy="122" r="10" fill="#EF7D6C" stroke="none" opacity=".6"/>
+    <circle cx="163" cy="119" r="10" fill="#EF7D6C" stroke="none" opacity=".6"/>
+    <!-- sparkle -->
+    <path d="M190 47 L194 59 L207 62 L196 69 L193 82 L185 70 L172 66 L185 59 Z" fill="#F7BB20" stroke-width="5"/>
+  </g>
+</svg>

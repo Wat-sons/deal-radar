@@ -2,12 +2,17 @@
 
 **在线看报告：<https://wat-sons.github.io/deal-radar/>**（每小时自动更新）
 
+> **2026-12-20 视觉重构进行中（Phase 01 + 02）**
+> 工程与数据审计见 [DEAL_RADAR_AUDIT.md](DEAL_RADAR_AUDIT.md)；
+> 卡通视觉规范见 [DEAL_RADAR_ART_DIRECTION.md](DEAL_RADAR_ART_DIRECTION.md)；
+> 可运行原型见 [prototype/README.md](prototype/README.md)。原型尚未接入线上，采集与判定逻辑未改。
+
 盯麦当劳 / 肯德基 / 塔斯汀的美团团购套餐，**50 元以内、价格跌破你自己定的「白菜线」就弹通知**。
 
-- 数据：什么值得买（SMZDM）本地生活频道，聚合了美团、抖音、淘宝的团购爆料，标题是商品名、价格是实付价
-- 判定：白菜线 / 同款历史新低 / 原价 5 折以下（可选：同品类分位）
+- 数据：什么值得买（SMZDM）本地生活频道，聚合了美团、抖音、淘宝的团购爆料；标题是商品名，`price` 取自 `article_price`（爆料标价，不等同于经核验的最终实付价）
+- 判定：白菜线 / 同款其他爆料最低 / 原价 5 折以下（可选：同品类分位）——当前实现与“历史新低”的语义差异见审计报告
 - 通知：Windows 桌面 toast、企业微信 / 钉钉 / 飞书 / Server酱 / Telegram、邮件
-- 产物：`reports/latest.html`（卡片式报告），`data/radar.db`（价格历史，用来算「历史新低」）
+- 产物：`reports/latest.html`（卡片式报告），`data/radar.db`（含 `price_points` 表；当前每个商品仅一个价格点，实际“同款新低”比较读取 `deals`，并非时间序列）
 
 ## 快速开始
 
